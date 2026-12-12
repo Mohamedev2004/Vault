@@ -1,0 +1,854 @@
+{
+  "model": "Workspace.StylizedFireModes.Mode4_FlameBody",
+  "place": "VFX",
+  "captured": "2026-11-11",
+  "shared": {
+    "Enabled": true,
+    "Orientation": "FacingCamera",
+    "LightInfluence": 0,
+    "FlipbookStartRandom": false,
+    "EmissionDirection": "Top",
+    "Shape": "Box",
+    "ShapeInOut": "Outward",
+    "ShapeStyle": "Volume",
+    "ShapePartial": 1,
+    "Squash": 0,
+    "TimeScale": 1,
+    "VelocityInheritance": 0,
+    "LockedToPart": false,
+    "WindAffectsDrag": false
+  },
+  "part": {
+    "name": "Fire",
+    "position": [
+      -41,
+      2.6,
+      50
+    ],
+    "size": [
+      1,
+      1,
+      1
+    ],
+    "transparency": 1,
+    "anchored": true,
+    "canCollide": false,
+    "light": {
+      "name": "PointLight",
+      "range": 12,
+      "brightness": 1.2,
+      "color": [
+        255,
+        140,
+        70
+      ],
+      "shadows": false,
+      "enabled": true
+    }
+  },
+  "attachments": [
+    {
+      "name": "StylizedFire",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "emitters": [
+        {
+          "Name": "StylizedFlame",
+          "Texture": "rbxassetid://13469952619",
+          "Group": "LongFlame",
+          "FlipbookLayout": "Grid4x4",
+          "FlipbookMode": "OneShot",
+          "FlipbookFramerate": [
+            1,
+            1
+          ],
+          "Color": [
+            [
+              0,
+              255,
+              149,
+              149
+            ],
+            [
+              1,
+              255,
+              96,
+              82
+            ]
+          ],
+          "Size": [
+            [
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              4.6,
+              0
+            ]
+          ],
+          "Transparency": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.12,
+              0,
+              0
+            ],
+            [
+              0.85,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "Lifetime": [
+            0.9,
+            1
+          ],
+          "Rate": 2.4,
+          "Speed": [
+            0.5,
+            0.9
+          ],
+          "SpreadAngle": [
+            10,
+            10
+          ],
+          "Acceleration": [
+            0,
+            0,
+            0
+          ],
+          "Drag": 0,
+          "Rotation": [
+            -14,
+            14
+          ],
+          "RotSpeed": [
+            0,
+            0
+          ],
+          "LightEmission": 0.5,
+          "Brightness": 1.2,
+          "ZOffset": 0
+        },
+        {
+          "Name": "StylizedFlameInner",
+          "Texture": "rbxassetid://11764000644",
+          "Group": "Core",
+          "FlipbookLayout": "Grid2x2",
+          "FlipbookMode": "OneShot",
+          "FlipbookFramerate": [
+            1,
+            1
+          ],
+          "Color": [
+            [
+              0,
+              185,
+              118,
+              60
+            ],
+            [
+              1,
+              185,
+              118,
+              60
+            ]
+          ],
+          "Size": [
+            [
+              0,
+              2.4,
+              0
+            ],
+            [
+              1,
+              3,
+              0
+            ]
+          ],
+          "Transparency": [
+            [
+              0,
+              0.2,
+              0
+            ],
+            [
+              1,
+              0.2,
+              0
+            ]
+          ],
+          "Lifetime": [
+            0.5,
+            0.6
+          ],
+          "Rate": 3,
+          "Speed": [
+            0.2,
+            0.5
+          ],
+          "SpreadAngle": [
+            20,
+            20
+          ],
+          "Acceleration": [
+            0,
+            0,
+            0
+          ],
+          "Drag": 0,
+          "Rotation": [
+            0,
+            360
+          ],
+          "RotSpeed": [
+            0,
+            0
+          ],
+          "LightEmission": 0.95,
+          "Brightness": 0.4,
+          "ZOffset": 0.6
+        },
+        {
+          "Name": "FlameBits",
+          "Texture": "rbxassetid://15398107645",
+          "Group": "Secondary",
+          "FlipbookLayout": "Grid4x4",
+          "FlipbookMode": "OneShot",
+          "FlipbookFramerate": [
+            1,
+            1
+          ],
+          "Color": [
+            [
+              0,
+              255,
+              138,
+              138
+            ],
+            [
+              1,
+              255,
+              96,
+              82
+            ]
+          ],
+          "Size": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1.3,
+              0
+            ]
+          ],
+          "Transparency": [
+            [
+              0,
+              0.3,
+              0
+            ],
+            [
+              0.1,
+              0,
+              0
+            ],
+            [
+              0.85,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "Lifetime": [
+            0.7,
+            0.95
+          ],
+          "Rate": 1.6,
+          "Speed": [
+            2.6,
+            4.2
+          ],
+          "SpreadAngle": [
+            60,
+            60
+          ],
+          "Acceleration": [
+            0,
+            1,
+            0
+          ],
+          "Drag": 1.2,
+          "Rotation": [
+            0,
+            360
+          ],
+          "RotSpeed": [
+            0,
+            0
+          ],
+          "LightEmission": 0.6,
+          "Brightness": 1.25,
+          "ZOffset": 0.3
+        },
+        {
+          "Name": "SmokeTrail",
+          "Texture": "rbxassetid://126533699507957",
+          "Group": "Secondary",
+          "FlipbookLayout": "Grid4x4",
+          "FlipbookMode": "OneShot",
+          "FlipbookFramerate": [
+            1,
+            1
+          ],
+          "Color": [
+            [
+              0,
+              84,
+              51,
+              51
+            ],
+            [
+              1,
+              84,
+              51,
+              51
+            ]
+          ],
+          "Size": [
+            [
+              0,
+              2.858,
+              0
+            ],
+            [
+              0.025,
+              2.972,
+              0
+            ],
+            [
+              0.051,
+              3.071,
+              0
+            ],
+            [
+              0.078,
+              3.154,
+              0
+            ],
+            [
+              0.091,
+              3.191,
+              0
+            ],
+            [
+              0.112,
+              3.239,
+              0
+            ],
+            [
+              0.141,
+              3.292,
+              0
+            ],
+            [
+              0.156,
+              3.315,
+              0
+            ],
+            [
+              0.178,
+              3.343,
+              0
+            ],
+            [
+              0.21,
+              3.371,
+              0
+            ],
+            [
+              0.251,
+              3.393,
+              0
+            ],
+            [
+              0.277,
+              3.4,
+              0
+            ],
+            [
+              0.312,
+              3.403,
+              0
+            ],
+            [
+              0.379,
+              3.392,
+              0
+            ],
+            [
+              0.461,
+              3.362,
+              0
+            ],
+            [
+              0.666,
+              3.27,
+              0
+            ],
+            [
+              0.763,
+              3.234,
+              0
+            ],
+            [
+              0.822,
+              3.217,
+              0
+            ],
+            [
+              0.884,
+              3.205,
+              0
+            ],
+            [
+              1,
+              3.195,
+              0
+            ]
+          ],
+          "Transparency": [
+            [
+              0,
+              0.7,
+              0
+            ],
+            [
+              1,
+              0.7,
+              0
+            ]
+          ],
+          "Lifetime": [
+            1.5,
+            1.9
+          ],
+          "Rate": 2,
+          "Speed": [
+            1.8,
+            2.6
+          ],
+          "SpreadAngle": [
+            180,
+            180
+          ],
+          "Acceleration": [
+            0,
+            0.9,
+            0
+          ],
+          "Drag": 1.5,
+          "Rotation": [
+            0,
+            360
+          ],
+          "RotSpeed": [
+            -10,
+            10
+          ],
+          "LightEmission": 0,
+          "Brightness": 1,
+          "ZOffset": -0.6,
+          "ExtraAttributes": {
+            "Size_BezierHandles": "[{\"hoy\":0.9820000000000001,\"hox\":0.2,\"hiy\":0,\"e\":0,\"t\":0,\"hix\":0,\"v\":2.8577},{\"hoy\":0,\"hox\":0,\"hiy\":0,\"e\":0,\"t\":1,\"hix\":-0.55,\"v\":3.1954}]"
+          }
+        }
+      ]
+    },
+    {
+      "name": "StylizedFire_WispsAndRings",
+      "position": [
+        0,
+        -2,
+        0
+      ],
+      "emitters": [
+        {
+          "Name": "StylizedFlame",
+          "Texture": "rbxassetid://15398107645",
+          "Group": "LongFlame",
+          "FlipbookLayout": "Grid4x4",
+          "FlipbookMode": "OneShot",
+          "FlipbookFramerate": [
+            1,
+            1
+          ],
+          "Color": [
+            [
+              0,
+              255,
+              120,
+              120
+            ],
+            [
+              1,
+              255,
+              120,
+              120
+            ]
+          ],
+          "Size": [
+            [
+              0,
+              3.2,
+              0
+            ],
+            [
+              1,
+              4.2,
+              0
+            ]
+          ],
+          "Transparency": [
+            [
+              0,
+              0.35,
+              0
+            ],
+            [
+              0.08,
+              0,
+              0
+            ],
+            [
+              0.88,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "Lifetime": [
+            0.85,
+            1
+          ],
+          "Rate": 5,
+          "Speed": [
+            0.4,
+            0.9
+          ],
+          "SpreadAngle": [
+            22,
+            22
+          ],
+          "Acceleration": [
+            0,
+            0,
+            0
+          ],
+          "Drag": 0,
+          "Rotation": [
+            0,
+            360
+          ],
+          "RotSpeed": [
+            0,
+            0
+          ],
+          "LightEmission": 1,
+          "Brightness": 3,
+          "ZOffset": 0
+        },
+        {
+          "Name": "StylizedFlameInner",
+          "Texture": "rbxassetid://14162686582",
+          "Group": "Core",
+          "FlipbookLayout": "Grid4x4",
+          "FlipbookMode": "OneShot",
+          "FlipbookFramerate": [
+            1,
+            1
+          ],
+          "Color": [
+            [
+              0,
+              255,
+              129,
+              129
+            ],
+            [
+              1,
+              255,
+              129,
+              129
+            ]
+          ],
+          "Size": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              1,
+              2.5,
+              0
+            ]
+          ],
+          "Transparency": [
+            [
+              0,
+              0.35,
+              0
+            ],
+            [
+              0.08,
+              0,
+              0
+            ],
+            [
+              0.88,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "Lifetime": [
+            0.8,
+            0.95
+          ],
+          "Rate": 3,
+          "Speed": [
+            0.2,
+            0.5
+          ],
+          "SpreadAngle": [
+            25,
+            25
+          ],
+          "Acceleration": [
+            0,
+            0,
+            0
+          ],
+          "Drag": 0,
+          "Rotation": [
+            0,
+            360
+          ],
+          "RotSpeed": [
+            0,
+            0
+          ],
+          "LightEmission": 1,
+          "Brightness": 3,
+          "ZOffset": 0.6
+        }
+      ]
+    }
+  ],
+  "removed_emitters_note": "Present in the first dump of 2026-11-11, deleted by the owner before the final check. Not part of the live effect; kept only so the values are not lost.",
+  "removed_emitters": [
+    {
+      "Name": "Images/320753f4892a9992d620282c6760c0c9",
+      "Texture": "rbxassetid://103566805811063",
+      "Group": "Secondary",
+      "FlipbookLayout": "None",
+      "FlipbookMode": "OneShot",
+      "FlipbookFramerate": [
+        0,
+        0
+      ],
+      "Color": [
+        [
+          0,
+          255,
+          150,
+          89
+        ],
+        [
+          1,
+          255,
+          150,
+          89
+        ]
+      ],
+      "Size": [
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "Transparency": [
+        [
+          0,
+          0.328,
+          0
+        ],
+        [
+          0.032,
+          0.361,
+          0
+        ],
+        [
+          0.064,
+          0.399,
+          0
+        ],
+        [
+          0.178,
+          0.536,
+          0
+        ],
+        [
+          0.226,
+          0.591,
+          0
+        ],
+        [
+          0.268,
+          0.638,
+          0
+        ],
+        [
+          0.303,
+          0.675,
+          0
+        ],
+        [
+          0.359,
+          0.73,
+          0
+        ],
+        [
+          0.409,
+          0.774,
+          0
+        ],
+        [
+          0.461,
+          0.816,
+          0
+        ],
+        [
+          0.506,
+          0.848,
+          0
+        ],
+        [
+          0.565,
+          0.884,
+          0
+        ],
+        [
+          0.627,
+          0.917,
+          0
+        ],
+        [
+          0.666,
+          0.935,
+          0
+        ],
+        [
+          0.693,
+          0.945,
+          0
+        ],
+        [
+          0.749,
+          0.964,
+          0
+        ],
+        [
+          0.807,
+          0.979,
+          0
+        ],
+        [
+          0.869,
+          0.991,
+          0
+        ],
+        [
+          0.933,
+          0.998,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "Lifetime": [
+        2,
+        2
+      ],
+      "Rate": 3,
+      "Speed": [
+        2,
+        4.5
+      ],
+      "SpreadAngle": [
+        30,
+        30
+      ],
+      "Acceleration": [
+        0,
+        1.2,
+        0
+      ],
+      "Drag": 3,
+      "Rotation": [
+        0,
+        0
+      ],
+      "RotSpeed": [
+        0,
+        0
+      ],
+      "LightEmission": 0,
+      "Brightness": 3,
+      "ZOffset": 0.2,
+      "ExtraAttributes": {
+        "Transparency_BezierHandles": "[{\"hoy\":0.2,\"hox\":0.2,\"hiy\":0,\"e\":0,\"t\":0,\"hix\":0,\"v\":0.328},{\"hoy\":0,\"hox\":0,\"hiy\":0,\"e\":0,\"t\":1,\"hix\":-0.55,\"v\":1}]"
+      },
+      "wasUnder": "StylizedFire"
+    }
+  ]
+}

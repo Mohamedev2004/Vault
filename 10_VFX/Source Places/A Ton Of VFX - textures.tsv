@@ -1,0 +1,1329 @@
+ID	uses	class	flipbook	in_vault_already	example_path
+16878181512	242	ParticleEmitter	None	yes	Lightning Projectile.Impact.Spec1
+16879797476	149	ParticleEmitter	None	NEW	Circle.LobbyCircle.Floor.SpecCircle1
+15057892718	136	ParticleEmitter	Grid4x4	yes	Animals.LuckyTorso.Attachment.WaterSplash
+5789352409	67	ParticleEmitter	None	yes	VFX.Tie Zombiee.RightUpperArm.Particle.ParticleEmitter
+243664672	60	ParticleEmitter	None	yes	Particle Pack.Particles.StormCloud.Particle
+13795988483	59	ParticleEmitter	Grid4x4	yes	Animals.LW4.Spl
+113678423988783	57	ParticleEmitter	Grid4x4	NEW	Animals.LuckyTorso.Attachment.Pixel Burst 60
+1277447946	56	Beam	-	NEW	VFX.Folder.Part.Attachment.Beam
+10000680816	55	ParticleEmitter	None	NEW	RootPart.floor.specs1
+10953167939	55	ParticleEmitter	None	yes	VFX.VFX.ChainAuraVFX.VFX.Db
+11446801985	55	ParticleEmitter	Grid8x8	yes	Particle Pack.PARTICLE PACK by ReiAkaris.PACKS.04 - BLACK HOLE [B].MIDDLE.VOID
+3693756254	54	Beam	-	NEW	VFX.Folder.Model.Part.Beam1
+5407030718	52	ParticleEmitter	None	NEW	Particle Pack.Particles.Part.Blue1
+17062452122	49	ParticleEmitter	None	yes	Bow.Three.Star12
+17391818367	48	ParticleEmitter	None	yes	Gravity.Gravity attack.gravity thingie floor.Star102
+5511893461	48	Beam	-	NEW	VFX.Folder.Model.JanKenPO.end.Beam
+4509687978	47	ParticleEmitter	None	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.01 - FLAMES.A - CANDLELIGHT.MIDDLE.GLOW
+16865844052	46	ParticleEmitter	Grid4x4	NEW	Animals.LW2.Water6
+16879789169	46	ParticleEmitter	None	yes	Space projectile.Impact.Spec19
+1084996976	45	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Effect.Part.Attachment.Bits
+134660140543497	44	ParticleEmitter	Grid4x4	NEW	Animals.LW4.Pix2
+5511887359	44	ParticleEmitter	None	yes	VFX.Folder.Silva orbs2.Silvas Orb.Effect.Core.Attachment.Bolts
+10716751908	42	ParticleEmitter	None	NEW	VFX.Aura.Head.Galaxy
+10716752960	42	ParticleEmitter	None	NEW	VFX.Aura.Head.Galaxy2
+10717728332	42	ParticleEmitter	None	NEW	VFX.Aura.Head.Swirl3
+14004161351	42	ParticleEmitter	Grid4x4	yes	Emerald Colouring.Trail.Wiggly Ball
+14817845631	41	ParticleEmitter	Grid4x4	NEW	Animals.LW4.water2
+6706234595	41	ParticleEmitter	None	yes	VFX.VFX.Gravity.GravityP.A.Smoke3
+106157690415710	39	ParticleEmitter	Grid4x4	yes	Animals.LuckyTorso.Attachment.Deepfried Energy
+16865869553	38	ParticleEmitter	Grid4x4	NEW	Animals.Main.Water9
+13271148125	36	ParticleEmitter	None	yes	BackwardsSlash.2.Blob 2
+16867537263	36	ParticleEmitter	Grid4x4	NEW	Animals.LW4.Smoke
+17510992903	35	ParticleEmitter	Grid8x8	yes	Animals.RW4.Cursed Energy Smoke
+16866058024	34	ParticleEmitter	Grid4x4	NEW	Emerald Colouring.Impact.Water28
+13580351149	33	ParticleEmitter	None	yes	Pot Hotspot.VfxInstance.fx.glow
+136177821208948	33	ParticleEmitter	None	yes	Animals.LuckyTorso.Star129
+411826681	33	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.stun.Torso.Attachment.ParticleEmitter
+11204150798	32	ParticleEmitter	None	NEW	VFX.VFX.ChainAuraVFX.HumanoidRootPart.G.Ground2
+14200879082	32	ParticleEmitter	Grid4x4	yes	Animals.Main.Energy Esque
+1075864321	31	ParticleEmitter	None	yes	Particle Pack.The Golden Particle Pack.Anime.Shiny-01.Main.Core1
+115410496767080	31	ParticleEmitter	Grid4x4	NEW	Animals.Main.Other63
+129448582199809	31	ParticleEmitter	Grid4x4	NEW	Animals.LW4.Pix
+16879828729	31	ParticleEmitter	None	yes	Gravity.Gravity attack.Spec34
+567502351	31	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.lightning god.Head.Attachment.ParticleEmitter
+14908979335	29	ParticleEmitter	Grid4x4	NEW	RootPart.floor.water1
+15068135889	29	ParticleEmitter	Grid4x4	yes	Animals.RW4.Stylized Smoke Circle1
+17511047347	29	ParticleEmitter	Grid4x4	yes	Animals.Cube.041.Shockwave twice
+5043599095	29	ParticleEmitter	None	NEW	VFX.Folder.Part.Attachment.ParticleEmitter
+118322059	28	ParticleEmitter	None	NEW	Particle Pack.Particles.SquaredSparkles.LavaBubble
+16879573368	28	ParticleEmitter	Grid4x4	yes	Animals.RW4.Spec5
+12159555294	27	ParticleEmitter	None	yes	Animals.THead.Attachment.Flare205New
+14017129441	27	ParticleEmitter	None	yes	VfxInstance.tungpart.specs
+132856944070520	26	ParticleEmitter	Grid8x8	NEW	Animals.Cube.089.GlassesSpec
+16865899680	26	ParticleEmitter	Grid4x4	yes	Water.Attachment.Water10
+16867347280	26	ParticleEmitter	Grid4x4	yes	Blue1.Attachment.Orange
+6444655780	26	Beam	-	NEW	VFX.Folder.Model.JanKenPO.end.Beam
+11845281419	25	ParticleEmitter	Grid4x4	yes	Animals.RW1.Water
+18953046796	25	ParticleEmitter	Grid2x2	yes	Animals.LW2.?!
+1038417320	24	ParticleEmitter	None	NEW	VFX.Folder..LeftLowerArm.ParticleEmitter
+15810941644	24	ParticleEmitter	Grid2x2	yes	Animals.LW2.Feather 2
+241685484	24	ParticleEmitter	None	NEW	Blue.Blue
+4976779930	24	ParticleEmitter	None	yes	VFX.Folder..LeftLowerArm.ParticleEmitter
+6764385668	24	ParticleEmitter	None	NEW	VFX.VFX.WindAwakening.Head.GreenA
+101951568492545	23	ParticleEmitter	Grid4x4	NEW	Animals.Cube.089.NewCursedEnergy
+11823051025	23	ParticleEmitter	Grid4x4	yes	Animals.LW4.Pixel Burst2
+11846119288	23	ParticleEmitter	Grid4x4	yes	Animals.Model.luckyblock.020.Topleft Burst
+13388204057	23	ParticleEmitter	Grid4x4	yes	Animals.Model.luckyblock.020.FlameAura
+13712003438	23	ParticleEmitter	Grid8x8	yes	Animals.Main.Energy 3D Orb
+15308453552	23	ParticleEmitter	Grid4x4	yes	Animals.Model.luckyblock.020.Shard.1
+16879808635	23	ParticleEmitter	None	yes	Blue1.Attachment.Orange
+506441968	23	ParticleEmitter	None	NEW	VFX.Folder.Jajanken Paper.Model.PAPER.EFFECTS HOLDER.Attachment.ParticleEmitter
+10526987890	22	Beam	-	yes	VFX.VFX.Cero_FREE.FireTexture.Beam0
+16865986014	22	ParticleEmitter	Grid4x4	NEW	Animals.LuckyTorso.Attachment.Water13
+275871881	22	ParticleEmitter	None	yes	Particle Pack.The Golden Particle Pack.Beams.Waterfall-01.Start.Clouds
+106087320867193	21	ParticleEmitter	Grid4x4	yes	Animals.LW4.Ce2
+11822996479	21	ParticleEmitter	Grid4x4	yes	Sword.Sword.Handle.Fancy Dissapearing Smoke
+12683695494	21	ParticleEmitter	Grid8x8	yes	Animals.RW1.Smoke
+16879804431	20	ParticleEmitter	None	yes	Sword.Sword.Blade.Spec25
+284872195	20	ParticleEmitter	None	NEW	Particle Pack.Particles.CursedSparkles.Cursed
+131621496472060	19	ParticleEmitter	Grid4x4	NEW	Model.Mat_teo.VfxInstance.lightning2
+16056965573	19	ParticleEmitter	Grid4x4	yes	BackwardsSlash.2.Glowing Bezier Line
+16511961942	19	ParticleEmitter	None	yes	FakeRootPart.Bone.002.001.flare
+2382169232	19	Beam	-	yes	VfxInstance.CenterBurrito.001.Beam
+528256032	19	ParticleEmitter	None	yes	Particle Pack.Particle Pack.sand.Torso.Attachment.ParticleEmitter
+10205180639	18	ParticleEmitter	None	yes	Animals.LW4.Specs2
+1141830599	18	ParticleEmitter	None	NEW	VFX.Rainbow Star Periastron.Handle.Big Star
+13410359900	18	ParticleEmitter	Grid8x8	yes	VFX.vfx.AuraVFX.Head.Smoke1
+17211298816	18	ParticleEmitter	None	yes	VfxInstance.tungpart.stars
+6262372113	18	Beam	-	NEW	VFX.Folder..HumanoidRootPart.AuraLightning1.Beam
+10180479311	17	ParticleEmitter	None	yes	Particle Pack.The Golden Particle Pack.Big.Explosion-01.Main.SmokeDark1
+1084970835	17	ParticleEmitter	None	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.08 - MISC.B - TREASURE.Middle.Core
+11448304274	17	ParticleEmitter	None	yes	Particle Pack.POF:RE AURA: Blue Heat.Head.Atom1
+11866744589	17	ParticleEmitter	Grid4x4	yes	Animals.LW4.Fire
+121409713377737	17	ParticleEmitter	Grid4x4	yes	Animals.Main.Stylized Smoke fading 3
+12240252334	17	Beam	-	NEW	VFX.VFX.Cero_FREE.BlackT.Beam0
+14066311352	17	ParticleEmitter	Grid8x8	yes	Animals.LW4.Smoke
+16865903588	17	ParticleEmitter	Grid4x4	NEW	Water.Attachment.Water12
+17612093017	17	ParticleEmitter	Grid4x4	yes	Space.Space area.Stylized Smoke13 fading
+244221535	17	ParticleEmitter	None	yes	Particle Pack.Particles.Star.Sparkles
+290556384	17	ParticleEmitter	None	NEW	Blue and Red block flame.flame.ParticleEmitter
+459960092	17	ParticleEmitter	None	NEW	VFX.Folder.Part.Attachment.ParticleEmitter
+10558510611	16	ParticleEmitter	None	yes	VFX.VFX.Gravity.GravityP.A.S1
+108744013363855	16	ParticleEmitter	Grid4x4	NEW	Animals.LW2.PixelBurst
+125716684677906	16	ParticleEmitter	Grid4x4	yes	VfxInstance.aura2
+13712001736	16	ParticleEmitter	None	yes	VFX.VFX.ChainAuraVFX.VFX.TraceB
+137666963718741	16	ParticleEmitter	Grid4x4	NEW	Animals.LW2.Water
+15691415178	16	ParticleEmitter	Grid4x4	yes	Model.Mat_teo.VfxInstance.lightning4
+3029306948	16	Beam	-	yes	Particle Pack.The Golden Particle Pack.Auras.RNG-Aura-01.HumanoidRootPart.BeamAttachment.Beam
+367813506	16	ParticleEmitter	None	NEW	Particle Pack.Particles.Strobes.ParticleEmitter
+101997125083564	15	ParticleEmitter	Grid4x4	yes	Animals.Model.Cube.017.bubbles_1
+107186527047028	15	ParticleEmitter	Grid4x4	NEW	Animals.Model.LW2.AOE Splash
+11866495294	15	ParticleEmitter	Grid4x4	yes	Animals.RW4.Pixelated Smoke Puff
+12363849826	15	ParticleEmitter	None	yes	Pot Hotspot.VfxInstance.squares
+12547707891	15	ParticleEmitter	None	yes	Pot Hotspot.VfxInstance.triangles
+12676066640	15	ParticleEmitter	None	yes	Pot Hotspot.VfxInstance.circles
+13780092154	15	ParticleEmitter	Grid4x4	yes	Model.Mat_teo.VfxInstance.lightning3
+140471746213044	15	ParticleEmitter	Grid4x4	yes	Animals.Tursu.StilSmoke
+14151918862	15	ParticleEmitter	Grid8x8	yes	VfxInstance.aura3
+16879659749	15	ParticleEmitter	Grid4x4	yes	Animals.Cylinder.002.Specs
+1746829167	15	ParticleEmitter	None	NEW	VFX.Folder.Particle.Inner Brighter
+37332909	15	ParticleEmitter	None	NEW	Purple.Glow purple
+11058965417	14	ParticleEmitter	None	yes	VFX.VFX.ChainAuraVFX.HumanoidRootPart.G.Ground2
+13027513864	14	ParticleEmitter	None	yes	Pot Hotspot.VfxInstance.floor.cubes1
+14261754295	14	ParticleEmitter	Grid8x8	yes	Particle Pack.Particle Pack (Water Based).Folder.Part.water 9
+1525327413	14	ParticleEmitter	None	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.08 - MISC.H - VENOM.Venom
+15396298607	14	ParticleEmitter	Grid4x4	NEW	Animals.RW4.CoolCloudTexture
+241576804	14	ParticleEmitter	None	NEW	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.02 - WATER.B - WATER SPRAY.WATER SPRAY
+258126401	14	ParticleEmitter	None	yes	Particle Pack.Particles.Nebula.Nebulea1
+298984512	14	ParticleEmitter	None	yes	Particle Pack.Particles.Stars.Stars
+456477850	14	ParticleEmitter	None	NEW	Particle Pack.Particles.Bubbles.Bubble
+132647721901466	13	ParticleEmitter	Grid4x4	NEW	Animals.Cube.089.Unique Fog Effect 4x4
+13580358178	13	ParticleEmitter	Grid4x4	yes	Animals.LuckyTorso.Attachment.Star shaped shockwave
+16310643442	13	ParticleEmitter	Grid4x4	yes	Animals.elephant.008.VfxInstance.PixelSmoke
+16559848454	13	ParticleEmitter	Grid4x4	NEW	Garama_and_Madundung.VfxInstance.JamVfxinstance.aura1
+16860307403	13	ParticleEmitter	Grid4x4	yes	Animals.Model.LW2.Fire38
+16892247104	13	ParticleEmitter	None	yes	Space projectile.Impact.Impact21
+296874871	13	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Fire.Fire
+6234354298	13	Beam	-	NEW	VFX.Folder.Model.JanKenPO.end.Beam
+6333489569	13	Beam	-	NEW	VFX.Folder.Model.JanKenPO.end.Beam
+1053548563	12	ParticleEmitter	None	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.08 - MISC.B - TREASURE.Middle.Singular Rays
+10545078665	12	ParticleEmitter	None	yes	Particle Pack.POF:RE AURA: Blue Heat.Head.Flame2
+11829306338	12	Beam	-	yes	Animals.eye1.003.2.Attachment.Beam
+12237413962	12	ParticleEmitter	Grid4x4	yes	Animals.THead.Glitch
+13131157579	12	ParticleEmitter	Grid8x8	yes	Garama_and_Madundung.VfxInstance.JamVfxinstance.aura4
+136169692215581	12	ParticleEmitter	Grid8x8	NEW	FakeRootPart.Bone.001.Wing.R.Wing.R.001.firespew.fire
+14992689187	12	ParticleEmitter	None	yes	Animals.LW2.feather
+16867383201	12	ParticleEmitter	Grid4x4	NEW	Animals.elephant.002.VfxInstance.Main
+16892226410	12	ParticleEmitter	None	yes	Old Fireball.Impact.Impact13
+243098098	12	ParticleEmitter	None	yes	Particle Pack.Particles.Electricity.TrailElectricity
+2916153928	12	ParticleEmitter	None	NEW	VFX.Folder.BasicHit.AttachmentBig.ParticleEmitter2
+5406968633	12	Beam	-	NEW	VFX.Folder.DarkOrbSkill.OnFinishRing.circle.1
+5511876855	12	ParticleEmitter	None	yes	VFX.Folder.Electrocuted.Torso.lightning
+1084991215	11	ParticleEmitter	None	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.08 - MISC.K - HOLINESS.Middle.Shining Circle
+11163755167	11	ParticleEmitter	Grid4x4	yes	Particle Pack.PARTICLE PACK by ReiAkaris.PACKS.07 - PORTAL [A].MIDDLE.AURA
+11858773923	11	ParticleEmitter	Grid4x4	yes	Animals.elephant.008.VfxInstance.PixExpl
+1315202524	11	ParticleEmitter	None	yes	Particle Pack.Particle Pack.SwordHitEff2.Attachment.ParticleEmitter
+13448020277	11	ParticleEmitter	Grid4x4	yes	Animals.elephant.008.VfxInstance.PixelStar
+137184779662823	11	ParticleEmitter	None	NEW	Pot Hotspot.VfxInstance.bones
+13795304468	11	ParticleEmitter	Grid4x4	yes	Emerald Colouring.Impact.Breaking Splash
+140132683656606	11	ParticleEmitter	Grid4x4	NEW	Pot Hotspot.VfxInstance.weird
+14454562247	11	ParticleEmitter	Grid4x4	yes	Animals.Model.Cube.073.
+14522793999	11	ParticleEmitter	Grid4x4	yes	Animals.elephant.008.VfxInstance.SplitPixel
+15773612675	11	ParticleEmitter	None	yes	Sword.Sword.Core.Flare240New
+16523751212	11	ParticleEmitter	Grid4x4	NEW	Animals.elephant.002.VfxInstance.Side
+6741260601	11	ParticleEmitter	None	NEW	VFX.Folder.Super Namekian.Aura_Attachment.FormAura
+1084962479	10	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Core.Attachment.Core
+108523870700360	10	ParticleEmitter	None	yes	Orbs.Damage.Attachment.Flare213New
+11447021694	10	ParticleEmitter	Grid8x8	yes	Particle Pack.Particle Pack.Drain.Floor.ParticleEmitter
+12848554034	10	ParticleEmitter	Grid4x4	yes	Animals.LW2.Lightning
+15855917528	10	ParticleEmitter	Grid4x4	yes	Animals.LuckyTorso.Attachment.Stylized Smoke56 circle
+16843151641	10	ParticleEmitter	Grid4x4	NEW	Old Fireball.Moving.Fire2
+16846986401	10	ParticleEmitter	Grid4x4	NEW	Animals.Cylinder.002.Fire
+16866017937	10	ParticleEmitter	Grid4x4	NEW	Animals.RW4.Water21
+16879802703	10	ParticleEmitter	None	NEW	Water.Attachment.Spec24
+243728166	10	ParticleEmitter	None	yes	Particle Pack.Particles.Magic.ParticleEmitter
+356008990	10	Beam	-	NEW	VFX.Folder.Jajanken Rock.Right Arm.Beam
+4525311852	10	ParticleEmitter	None	NEW	VFX.Folder.Model.skill beam.tocuh explosion.Floor.part 2
+5898549549	10	ParticleEmitter	None	NEW	VFX.Folder.Model.Part.2
+6888586040	10	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.glitch effect.ParticleEmitterY
+107746228303534	9	Beam	-	NEW	Sword.Sword.Beams.Beam121
+11799607237	9	ParticleEmitter	Grid8x8	yes	Circle.LobbyCircle.Bottom.Cut Smoke
+11826888424	9	ParticleEmitter	Grid4x4	yes	VfxInstance.RightPiggy.aura1
+12105193694	9	ParticleEmitter	None	yes	IceGun.IceGun.Core.Flare170New
+125627415267513	9	ParticleEmitter	Grid8x8	yes	Animals.LW4.Ce3
+126034245450101	9	ParticleEmitter	Grid4x4	NEW	Gravity.Gravity attack.Floor.1.circleFlipbook2
+131087091781060	9	ParticleEmitter	Grid4x4	NEW	Animals.RootPart.PixelBu2
+132910928789440	9	ParticleEmitter	Grid4x4	NEW	Animals.THead.Numbers
+15433074325	9	ParticleEmitter	Grid4x4	yes	Animals.RW1.Pulse
+160041569	9	ParticleEmitter	None	NEW	Particle Pack.Particles.Fire.ParticleEmitter
+162595515	9	ParticleEmitter	None	NEW	Part.ParticleEmitter Main
+16867492882	9	ParticleEmitter	Grid4x4	yes	Water.Attachment.Smoke33
+17006132463	9	ParticleEmitter	Grid4x4	NEW	Animals.Cube.041.Lightning39
+242911609	9	ParticleEmitter	None	yes	Particle Pack.Particles.Fire.ParticleEmitter
+248625108	9	ParticleEmitter	None	NEW	Particle Pack.Particles.Fire_Blazing.Fire
+290434402	9	ParticleEmitter	None	NEW	Particle Pack.Particles.NightSky.Stars
+311395391	9	ParticleEmitter	None	yes	Particle Pack.Particle Pack.EffectPart.Effect.CoreMiniSparks
+348467696	9	ParticleEmitter	None	NEW	Particle Pack.Particles.Plasma.BlueFire
+4609193944	9	ParticleEmitter	None	yes	VFX.Folder.Stuff.Attachment.Ring
+464840466	9	ParticleEmitter	None	yes	Particle Pack.Particle Pack.wut u wont to m8.ParticleEmitter
+6430908053	9	ParticleEmitter	None	NEW	Spear.Aura.Middle.Glow
+6555389740	9	ParticleEmitter	None	NEW	VFX.Folder.SSJ3.Attachment.FormAura
+6594369527	9	ParticleEmitter	None	NEW	VFX.Folder.SSJ3.Attachment.FormAura
+6594386804	9	ParticleEmitter	None	NEW	VFX.Folder.SSJ3.Attachment.FormAura
+10034873151	8	ParticleEmitter	Grid8x8	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.02 - WATER.E - STEAM.MIDDLE.FWSSHHH
+100508142892955	8	ParticleEmitter	Grid4x4	NEW	Animals.RW1.CE2
+103018043698532	8	ParticleEmitter	Grid4x4	NEW	Garama_and_Madundung.VfxInstance.SaltVfxinstance.speccloud2
+10335418884	8	ParticleEmitter	None	yes	IceGun.IceGun.Body.Star119
+1053546634	8	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Area.Sparkles
+107239730589160	8	ParticleEmitter	Grid4x4	NEW	Animals.TTorso.Attachment.Water2
+1084955012	8	ParticleEmitter	None	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.08 - MISC.I - SHOCK BUBBLE.Attachment.Bolts
+12016903403	8	ParticleEmitter	None	NEW	Tengen.Model.Part.Attachment.Shockwave
+12143764059	8	ParticleEmitter	Grid8x8	NEW	Animals.Caylusbloxx.Aura2
+12681270997	8	ParticleEmitter	None	yes	Tengen.Model.Part.Attachment.sparks
+12681311322	8	ParticleEmitter	None	yes	Tengen.Model.Part.Attachment.specs
+12694585020	8	ParticleEmitter	None	NEW	Tengen.Model.Part.Attachment.drop
+12780365055	8	ParticleEmitter	Grid8x8	yes	Animals.Caylusbloxx.Flow2
+13279119039	8	ParticleEmitter	None	NEW	Tengen.Model.Part.Attachment.ParticleEmitter
+13279663468	8	ParticleEmitter	None	NEW	Tengen.Model.Part.Attachment.glow
+13465295373	8	ParticleEmitter	Grid4x4	NEW	Animals.Caylusbloxx.Aura1
+13468353904	8	ParticleEmitter	Grid4x4	yes	Animals.elephant.008.VfxInstance.PixelSmok2
+13674360091	8	ParticleEmitter	Grid4x4	yes	Slash Example.Attachment.Slash1Main
+13794844031	8	ParticleEmitter	Grid4x4	yes	Emerald Colouring.Trail.Stylized plain Blob Rise
+14875237203	8	ParticleEmitter	Grid4x4	NEW	Orcalero Orcala.VfxInstance.water6
+15268170416	8	ParticleEmitter	Grid4x4	yes	Animals.VfxInstance.Pixel Star 2
+15423959208	8	ParticleEmitter	Grid4x4	yes	Garama_and_Madundung.VfxInstance.SaltVfxinstance.speccloud1
+16018044176	8	ParticleEmitter	Grid4x4	yes	Animals.LuckyTorso.Fire2
+16356874730	8	ParticleEmitter	Grid8x8	NEW	Spear.Right.FrontLightning
+16664715772	8	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.Water-01.Main.Water1
+16865989365	8	ParticleEmitter	Grid4x4	NEW	Animals.TTorso.Attachment.Water2
+17176904006	8	ParticleEmitter	Grid4x4	NEW	Animals.LW2.Lightning
+18791624432	8	ParticleEmitter	Grid8x8	NEW	Orcalero Orcala.VfxInstance.floor.ParticleEmitter
+2065072762	8	ParticleEmitter	None	yes	VfxInstance.hearts
+243728104	8	ParticleEmitter	None	yes	Particle Pack.Particles.Magic.ParticleEmitter
+290833005	8	ParticleEmitter	None	yes	Particle Pack.Particles.StormCloud.Particle
+4753492159	8	ParticleEmitter	None	NEW	VFX.Folder.Part.Attachment.Flare
+5863509720	8	ParticleEmitter	None	NEW	VFX.Tie Zombiee.RightUpperArm.Particle.ParticleEmitter
+5898982019	8	Beam	-	NEW	VFX.Folder.Model.Part.1.4
+5950575879	8	ParticleEmitter	None	NEW	VFX.Tie Zombiee.RightUpperArm.Particle.ParticleEmitter
+5976254640	8	ParticleEmitter	None	NEW	VFX.Tie Zombiee.RightUpperArm.Particle.ParticleEmitter
+6682535486	8	ParticleEmitter	None	NEW	VFX.Folder.SSJGCharge.BOWERAUP.Lines
+102512194754725	7	ParticleEmitter	None	NEW	VfxInstance.CenterBurrito.onionrings
+10352551950	7	ParticleEmitter	None	yes	FakeRootPart.Bone.Bone.001.spin.ParticleEmitter
+106803572618024	7	ParticleEmitter	Grid4x4	yes	Pot Hotspot.VfxInstance.glitch2
+106995599776882	7	ParticleEmitter	Grid4x4	NEW	Animals.Model.LW2.Shard01
+1084961641	7	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Effect.Part.Attachment.Rays_Thin
+1084975295	7	ParticleEmitter	None	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.08 - MISC.B - TREASURE.Middle.Surrounding Aura
+11208218294	7	Beam	-	NEW	VFX.VFX.Laser Beam.Beam4
+113783830503238	7	ParticleEmitter	None	NEW	VfxInstance.CenterBurrito.groundbeef
+114486438983624	7	ParticleEmitter	Grid4x4	NEW	Animals.RW4.Fog 2
+131725470525741	7	ParticleEmitter	Grid4x4	NEW	Animals.Model.LW2.Cartoony Shards Impact
+1447674172	7	ParticleEmitter	None	NEW	VFX.Tie Zombiee.LeftUpperArm.Particle.aura
+15013979783	7	ParticleEmitter	Grid4x4	yes	Animals.RW4.Glow 1
+16867356453	7	ParticleEmitter	Grid4x4	NEW	Animals.Model.LW2.Stylized Smoke66
+16867397491	7	ParticleEmitter	Grid4x4	yes	Animals.RW4.Fog 3
+16879578139	7	ParticleEmitter	Grid8x8	NEW	Old Fireball.Moving.Spec7
+17006172452	7	ParticleEmitter	Grid4x4	NEW	Animals.Model.THead.cursed energy3421
+18326864825	7	ParticleEmitter	Grid4x4	yes	IceBullet.Impact.Fading Smoke Hole
+243660373	7	ParticleEmitter	None	yes	Particle Pack.Particles.Light.ParticleEmitter
+249902641	7	ParticleEmitter	None	yes	Particle Pack.Particles.Bubbles.Bubbles
+271522063	7	ParticleEmitter	None	NEW	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.04 - BLOOD.A - SUDDEN WOUND.MIDDLE.BLOOD01
+341277531	7	ParticleEmitter	None	yes	Particle Pack.Particles.Vortex.ParticleEmitter
+5726444189	7	ParticleEmitter	None	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.08 - MISC.L - POWER.Middle.Vortex
+6571027709	7	ParticleEmitter	None	NEW	VFX.Folder.Model.Dark bomb.Part.CenterAttachment.Fire
+10357952493	6	ParticleEmitter	None	yes	VFX.VFX.Vortex - Free VFX.A.Main
+10428805046	6	ParticleEmitter	None	yes	VFX.aura.Torso.aura2
+10439914655	6	ParticleEmitter	None	yes	VFX.VFX.ChainAuraVFX.HumanoidRootPart.G.Ground1
+10598374841	6	ParticleEmitter	None	yes	Particle Pack.Particle Pack (Water Based).Folder.Part.Flare1
+10637699514	6	ParticleEmitter	Grid4x4	yes	VfxInstance.Right.fx.aura2
+1084999891	6	ParticleEmitter	None	yes	Particle Pack.Particle Pack.SwordHitEff2.Attachment.ParticleEmitter
+11156590261	6	ParticleEmitter	None	yes	Particle Pack.POF:RE AURA: Blue Heat.Head.Steam
+11187840108	6	ParticleEmitter	None	yes	Particle Pack.The Golden Particle Pack.Big.Ball-01.FireSpecs1
+112633344837101	6	ParticleEmitter	Grid8x8	NEW	VfxInstance.rightorca.floorfx.ripple1
+11410124087	6	ParticleEmitter	None	yes	VFX.VFX.itemVFX.ItemVFX_Blue.A.HorizontalyP
+11534281007	6	ParticleEmitter	Grid4x4	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.01 - FLAMES.B - FLAMES.FIRE
+11773081059	6	ParticleEmitter	Grid4x4	yes	Animals.LW2.Stylized Smoke74
+11828156780	6	ParticleEmitter	None	yes	IceGun.IceGun.Core.Flare314New
+11844017484	6	ParticleEmitter	Grid4x4	yes	Borbardillo.001.aura4
+11990441996	6	ParticleEmitter	None	NEW	VFX.VFX.Fire  fist.Right Arm.A.D
+12026515010	6	ParticleEmitter	Grid4x4	NEW	VFX..Head.Primary
+12807576645	6	ParticleEmitter	Grid4x4	yes	VFX.Dummy.Torso.ParticleEmitter
+13676697224	6	ParticleEmitter	Grid2x2	yes	Slash Example.Attachment.specs
+13683892970	6	ParticleEmitter	Grid2x2	yes	Slash Example.Attachment.specs2
+13712000437	6	ParticleEmitter	None	NEW	VFX..Head.Tirtiary
+13828261486	6	ParticleEmitter	None	yes	Pierce.Pierce.Attachment.Sideways Spec 78
+138487779668330	6	ParticleEmitter	None	NEW	Note1Mini.Impact.AE_Impact_03
+140673573476401	6	ParticleEmitter	None	NEW	Animals.THead.Attachment.BeautifulFlare
+14164156363	6	ParticleEmitter	Grid4x4	yes	Animals.LuckyTorso.Pixelart Texture
+15059553660	6	ParticleEmitter	Grid4x4	yes	IceGun.IceGun.Tip.Noisy Line Spec 2
+15270205079	6	Beam	-	yes	Animals.eye1.003.2.Attachment.Beam
+15271472826	6	Beam	-	NEW	Animals.eye1.003.2.Attachment.Beam
+15271488130	6	Beam	-	yes	Animals.eye1.003.2.Attachment.Beam
+16504098653	6	ParticleEmitter	Grid4x4	yes	FireBullet.Attachment.Basic Flame Wisp
+16511173887	6	ParticleEmitter	Grid8x8	yes	Circle.002.fx2.ParticleEmitter
+16676455805	6	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Auras.Fire-Aura-01.Head.H
+16865822115	6	ParticleEmitter	Grid4x4	NEW	Garama_and_Madundung.VfxInstance.JamVfxinstance.jamfloor.ripples2
+16865991773	6	ParticleEmitter	Grid8x8	NEW	VfxInstance.toilet.smoke1
+16879583142	6	ParticleEmitter	Grid8x8	NEW	VfxInstance.confetti1
+17005474307	6	ParticleEmitter	Grid4x4	yes	Animals.LW2.Lightning2
+17476697388	6	Trail	-	yes	Vfxinstance.tire1001.Trail
+2360242557	6	ParticleEmitter	None	yes	VFX.aura.Torso.aura
+243331916	6	ParticleEmitter	None	yes	Particle Pack.Particles.MusicalNotes.Beats
+2515337227	6	ParticleEmitter	None	NEW	VFX.Folder.Meteor Spawn.Part.CenterAttachment.Wave1
+3283071087	6	ParticleEmitter	None	yes	VFX.Folder.Tech Sphere.Bubble.Hex
+3487287017	6	ParticleEmitter	None	NEW	VFX.Folder.Model.skill beam.tocuh explosion.Floor.part
+400367266	6	ParticleEmitter	None	NEW	VFX.Folder.Model.Dark bomb.Part.CenterAttachment.InnerFire
+434732071	6	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.vampiric.Torso.Attachment.ParticleEmitter
+4705368203	6	ParticleEmitter	None	NEW	VFX.Folder.Part.Attachment.ParticleEmitter
+479944105	6	ParticleEmitter	None	NEW	Particle Pack.Particles.Smoke.Hole
+4813316821	6	Beam	-	yes	VFX.Folder.DarkOrbSkill.InnerParticleDome.2.Beam
+6127709348	6	ParticleEmitter	None	NEW	VFX.Folder.Model.Center.Attachment.Decay1
+6246398215	6	ParticleEmitter	None	yes	VFX.Folder.Part.Attachment.ParticleEmitter
+6497384581	6	ParticleEmitter	None	NEW	VFX.Folder..Head.Eyes.ParticleEmitter
+6553078896	6	Trail	-	NEW	VFX.Folder.Model.Wind.Trail
+6732711844	6	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.B - Arcs v1 [C].Middle.Arcs
+1021559161	5	ParticleEmitter	None	yes	Particle Pack.Particle Pack.HitEff4.Attachment.Hit
+10263067827	5	ParticleEmitter	None	yes	VFX.VFX.RedSlash_VFX.A.S1
+103238117530897	5	ParticleEmitter	Grid4x4	NEW	VfxInstance.Right.butterflies
+106896466460890	5	ParticleEmitter	Grid4x4	NEW	VfxInstance.blackcube2
+1084959312	5	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Core.Attachment.Bolts
+10953621940	5	ParticleEmitter	None	NEW	VFX.VFX.Suna Spikes.Suna: Sand Spikes BIG.Sand
+112629787601025	5	Trail	-	NEW	Lightning Projectile.Trails.Beam105
+114983346567654	5	ParticleEmitter	None	NEW	Note.Attachment.Wavey
+116467238228309	5	ParticleEmitter	Grid4x4	yes	VfxInstance.fx.web
+11866455263	5	ParticleEmitter	Grid4x4	yes	Animals.Hat1.Grainy Bright Shockwave
+118883496017040	5	ParticleEmitter	None	yes	Old Fireball.Impact.Ground23
+11989899750	5	ParticleEmitter	Grid4x4	yes	VFX..Head.Secondary
+125214381397274	5	ParticleEmitter	Grid4x4	yes	Animals.Hair.Fancy Spinning Lightning
+125297388152287	5	ParticleEmitter	Grid4x4	NEW	VfxInstance.Center.swirls
+125315542080455	5	ParticleEmitter	None	NEW	Note1Mini.Impact.Swirls15
+134531274	5	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Part.Blood2
+135482100082072	5	Beam	-	yes	Bow.Star bow.Folder.Beam127
+13603608421	5	ParticleEmitter	Grid8x8	yes	Animals.Main.Attachment.AOE Slash 3
+13818306392	5	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Big.Ball-01.Main.Fire1
+140718057216444	5	ParticleEmitter	Grid8x8	yes	Animals.Hair.Different Lightning
+1463874772	5	ParticleEmitter	None	NEW	VFX.Folder.BasicHit.BlockPerfect.ParticleEmitter2
+1463939561	5	ParticleEmitter	None	yes	VFX.Folder.BasicHit.Guard.GuardBreak
+14762708319	5	ParticleEmitter	Grid4x4	yes	Particle Pack.Particle Pack (Water Based).Folder.Part.Pulse
+15424625690	5	ParticleEmitter	Grid8x8	yes	Garama_and_Madundung.VfxInstance.JamVfxinstance.droplets
+16075759249	5	ParticleEmitter	Grid4x4	yes	VfxInstance.blackcube1
+17062454661	5	ParticleEmitter	None	NEW	Animals.Main.floor.Star32
+17062535921	5	ParticleEmitter	Grid4x4	yes	Orbs.Damage.Attachment.Fire55
+17163702417	5	ParticleEmitter	Grid4x4	NEW	Garama_and_Madundung.VfxInstance.JamVfxinstance.aura3
+1946917526	5	ParticleEmitter	None	NEW	VFX.Folder.Part.Attachment.ParticleEmitter
+241674353	5	ParticleEmitter	None	NEW	Particle Pack.Particles.Electricity.ParticleEmitter
+241922778	5	ParticleEmitter	None	NEW	Smoke.Smoke
+242997264	5	ParticleEmitter	None	NEW	Particle Pack.Particles.TailedFireball.ParticleEmitter
+243043229	5	ParticleEmitter	None	yes	Particle Pack.Particles.Lightning_1.ParticleEmitter
+243457340	5	ParticleEmitter	None	yes	Particle Pack.Particles.Splash_1.Splash
+243660364	5	ParticleEmitter	None	yes	Particle Pack.Particles.Particals.ParticleEmitter2
+243664729	5	ParticleEmitter	None	yes	Particle Pack.Particles.PaintSmear.Smear
+247558123	5	ParticleEmitter	None	NEW	Particle Pack.Particles.Hearts.Hearts
+249481494	5	ParticleEmitter	None	NEW	Particle Pack.Particles.Galaxy.ParticleEmitter
+256038163	5	ParticleEmitter	None	yes	Particle Pack.Particles.Tickets.Tickets
+256038800	5	ParticleEmitter	None	yes	Particle Pack.Particles.Roblox.ChaChing
+258128463	5	ParticleEmitter	None	yes	Particle Pack.Particles.Puff.Puff
+3052949762	5	ParticleEmitter	None	yes	VFX.VFX.ChainAuraVFX.HumanoidRootPart.A.Star1
+3074825547	5	ParticleEmitter	None	yes	VFX..Head.Part.Flowing energy
+37037765	5	ParticleEmitter	None	yes	Particle Pack.Particles.Stars.ParticleEmitter
+387288028	5	ParticleEmitter	None	yes	Particle Pack.Particles.Splash_2.Water
+3995331885	5	ParticleEmitter	None	NEW	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.08 - MISC.J - ELECTRIC ORB.Sparks
+4718897358	5	Trail	-	NEW	VFX.Folder.Part.Attachment.Trail
+5043715023	5	ParticleEmitter	None	NEW	VFX.Folder.Part.Attachment.ParticleEmitter
+5077876271	5	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.F - 2XL Fire.Flames
+6091474388	5	Beam	-	yes	VFX..Torso.Beam5
+6365212829	5	Beam	-	NEW	VFX..Torso.energy1
+6763809313	5	ParticleEmitter	None	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.02 - WATER.B - WATER SPRAY.MIDDLE.MAIN SPRAY
+100545368205823	4	ParticleEmitter	None	yes	Gravity.Gravity attack.Middle.Flare300New
+101064921051567	4	ParticleEmitter	Grid8x8	yes	Animals.RootPart.Attachment.Warningsign_00000
+10198434999	4	ParticleEmitter	Grid4x4	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.07 - STRIKES & EFFECTS.B - NORMAL STRIKE [B].MIDDLE.STRIKES
+102435530126413	4	ParticleEmitter	Grid4x4	NEW	VfxInstance.aura3
+103526721461516	4	ParticleEmitter	Grid4x4	NEW	Animals.LuckyTorso.Particle.BatsOther
+10365550877	4	Beam	-	yes	Particle Pack.The Golden Particle Pack.Beams.Waterfall-01.Start.Beam
+105427977618886	4	ParticleEmitter	Grid4x4	yes	Note.Attachment.Blurred Flare
+10630207905	4	ParticleEmitter	None	NEW	VFX.vfx.FireVortexVFX.A.BigMain
+106460254906254	4	ParticleEmitter	Grid4x4	NEW	Garama_and_Madundung.VfxInstance.SaltVfxinstance.saltfloor.impact2
+10747986900	4	ParticleEmitter	None	yes	Animals.THead.Dust
+1084969997	4	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Effect.Part.Attachment.Vortex
+1084976679	4	ParticleEmitter	None	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.08 - MISC.H - VENOM.Specks
+1084982817	4	ParticleEmitter	None	yes	Particle Pack.The Golden Particle Pack.Anime.Charge-01.Main.Core1
+108686175523625	4	ParticleEmitter	Grid8x8	NEW	Pot Hotspot.VfxInstance.floor.weird2
+10893072914	4	ParticleEmitter	None	yes	VFX.VFX.RedSlash_VFX.A.SlashB1
+11349507100	4	ParticleEmitter	Grid4x4	yes	FakeRootPart.Bone.006.Bone.001.coins.coins
+114332039	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Star.Star
+11492870634	4	ParticleEmitter	Grid4x4	yes	VFX.vfx.DarknessBallPart.B.Elec
+116065221253511	4	ParticleEmitter	Grid4x4	NEW	Animals.Hair.flash impact
+116952409636124	4	ParticleEmitter	Grid4x4	NEW	Animals.Hair.Blurry Star Impact
+126057477044712	4	ParticleEmitter	Grid4x4	yes	Animals.Model.THead.Cursed Energy Output
+12781828706	4	Beam	-	yes	Particle Pack.The Golden Particle Pack.Beams.Waterfall-01.Start.Beam
+129871600983536	4	ParticleEmitter	Grid4x4	NEW	End.Rotating Star
+12996605668	4	ParticleEmitter	Grid4x4	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.04 - BLOOD.A - SUDDEN WOUND.MIDDLE.BLOOD03
+135631503315282	4	ParticleEmitter	Grid4x4	NEW	VfxInstance.aura1
+13684001601	4	ParticleEmitter	None	yes	Slash Example.Attachment.slash hit
+137167224180401	4	ParticleEmitter	None	NEW	Note1Mini.Impact.Wavey
+138111953688137	4	ParticleEmitter	None	yes	Note1Mini.Impact.Rainbow2
+13976927757	4	Beam	-	NEW	VFX.VFX.ChainAuraVFX.HumanoidRootPart.Beam0
+140325877539261	4	ParticleEmitter	Grid4x4	NEW	VfxInstance.sahurfxpart.lightning2
+14379750639	4	ParticleEmitter	Grid4x4	yes	Emerald Colouring.Impact.Basic Hit
+149185730	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Cloud.Cloud
+15675258695	4	ParticleEmitter	Grid8x8	yes	VfxInstance.darkaura1
+16228000752	4	ParticleEmitter	Grid4x4	NEW	Spear.Right.Smoke
+16511093402	4	ParticleEmitter	Grid8x8	yes	Garama_and_Madundung.VfxInstance.SaltVfxinstance.speccloud3
+165424187	4	Trail	-	NEW	VFX.Rainbow Star Periastron.Server.ShardContent.Trail
+16771418430	4	ParticleEmitter	Grid4x4	yes	Animals.Meshes/DUDE_Cube.001 (2).Fading Magic Burst
+16846725471	4	ParticleEmitter	Grid4x4	NEW	Animals.luckyblock.087.BG1
+16865839709	4	ParticleEmitter	Grid4x4	NEW	Animals.Hair.Water4
+16879840263	4	ParticleEmitter	None	yes	Blue1.Attachment.Orange
+16892332741	4	ParticleEmitter	None	NEW	End.Impact.Impact40
+16892346551	4	ParticleEmitter	None	NEW	Blue1.Attachment.Orange
+16924846577	4	ParticleEmitter	Grid4x4	yes	Cube.001.Stylized blast3551
+16924875355	4	ParticleEmitter	Grid4x4	yes	FireGun.FireGun.Tip.Spinning Shard 2
+16997086012	4	ParticleEmitter	Grid4x4	yes	Animals.Hair.Impact4822
+17005839768	4	ParticleEmitter	Grid4x4	NEW	Lightning Projectile.Follow.Lightning25
+17006147619	4	ParticleEmitter	Grid4x4	NEW	Animals.Hair.Water46
+17226850679	4	ParticleEmitter	Grid4x4	NEW	IceBullet.Attachment.Other45
+17388327203	4	ParticleEmitter	Grid4x4	yes	Animals.luckyblock.006.Other52
+17388444841	4	ParticleEmitter	None	yes	Note1Mini.Impact.Crescent28
+17551627147	4	ParticleEmitter	Grid4x4	NEW	Garama_and_Madundung.VfxInstance.SaltVfxinstance.specs1
+17635358235	4	ParticleEmitter	Grid4x4	yes	Animals.THead.Glitch2
+180542708	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Roblox.Roblox
+1851669703	4	ParticleEmitter	None	yes	Particle Pack.The Golden Particle Pack.Anime.Stars-01.Main.Stars
+196506363	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Binary.1
+196506532	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Binary.0
+197195522	4	ParticleEmitter	None	NEW	VFX.Rainbow Star Periastron.Server.CometScript.CometParticles.CometDebris
+2316283203	4	Beam	-	yes	VFX.Folder.Model.skill beam.tocuh explosion.Floor.Beam
+242102147	4	ParticleEmitter	None	yes	Particle Pack.Particles.Flame.Flame
+242209918	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Splash.SquirtWater
+242627497	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Splatter.ParticleEmitter
+242986251	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Fire.ParticleEmitter
+243043091	4	ParticleEmitter	None	yes	Particle Pack.Particles.Lightning_2.ParticleEmitter
+243662747	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Orbs.Orbs
+253188697	4	ParticleEmitter	None	NEW	Particle Pack.Particles.SquareCircle.ParticleEmitter
+266430235	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Fire.ParticleEmitter
+271354416	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Sparkles.Sparkles
+271370648	4	ParticleEmitter	None	yes	Particle Pack.Particles.Sparks.Sparks
+271483335	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Water.Water
+281625948	4	ParticleEmitter	None	yes	Particle Pack.Particles.Spirals.TrailLightBeams
+281637108	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Electricity.Cursed
+284872207	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Spirals.Sparkle
+291880914	4	ParticleEmitter	None	yes	Particle Pack.Particles.Splatter.Splat
+298947128	4	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.stun.Torso.Attachment.ParticleEmitter
+30695537	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Bubbles.Bubbles
+332655294	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Smoke.ParticleEmitter
+332678205	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Stars.ParticleEmitter
+365844703	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Electronic.ParticleEmitter
+36721240	4	ParticleEmitter	None	yes	Particle Pack.Particles.Hearts.Hearts
+385601310	4	ParticleEmitter	None	NEW	Particle Pack.Particles.TIX.Tix
+400107014	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Flowers.Blue
+400119175	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Flowers.White
+400125192	4	ParticleEmitter	None	NEW	Particle Pack.Particles.Hearts.Blossom
+456477909	4	ParticleEmitter	None	NEW	Part.LuckyGreen
+4685807388	4	ParticleEmitter	None	NEW	VFX.Folder.Part.Attachment.Detail
+5228741725	4	Beam	-	NEW	VFX.Folder.Meteor.Part.BeamAttachment2.Beam
+5234964512	4	ParticleEmitter	None	NEW	VFX.Folder.DarkOrbSkill.Rotate.InnerDome.77
+567395887	4	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.sand.Torso.Attachment.ParticleEmitter
+5954439166	4	ParticleEmitter	None	NEW	VFX.Folder.Part.Attachment.ParticleEmitter
+626588936	4	ParticleEmitter	None	yes	Particle Pack.Particle Pack.earth.Torso.Attachment.ParticleEmitter
+6493333927	4	Beam	-	NEW	VFX.Folder.Meteor.Part.BeamSmokeAttachment0.Beam
+6569118042	4	ParticleEmitter	None	yes	VFX.vfx.WheelPart.A.slash2
+6673021984	4	ParticleEmitter	None	yes	Animals.THead.Light
+6820871121	4	ParticleEmitter	None	NEW	VFX.Folder.Pull.Rage Pull.Attachment.Ring
+6839837500	4	ParticleEmitter	None	NEW	VFX.Folder.Slash Genshin Pack.Torso.ParticleA.Specs
+6865222957	4	ParticleEmitter	None	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.08 - MISC.G - CHARGE.Middle.Charge
+6887062144	4	ParticleEmitter	None	NEW	VFX.Folder.Model.JanKenPO.Attachment.air
+100809779655799	3	ParticleEmitter	None	NEW	Note1Mini.Impact.Flare18New
+101535472799928	3	ParticleEmitter	Grid4x4	NEW	Animals.Main.Wind15
+10198439352	3	ParticleEmitter	Grid4x4	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.07 - STRIKES & EFFECTS.C - NORMAL STRIKE [C].MIDDLE.STRIKES
+10337713824	3	ParticleEmitter	None	yes	Particle Pack.The Golden Particle Pack.Anime.Wind-01.Main.Wind2
+10348071181	3	ParticleEmitter	None	NEW	VFX.VFX.Suna Spikes.Suna Tornado.A.GR
+10365549270	3	ParticleEmitter	None	yes	VFX..Torso.Ring.Slashes
+104254946757697	3	ParticleEmitter	Grid4x4	NEW	Halloween.Orange Halloween.Core.Thaw Flare 1
+106302026938128	3	ParticleEmitter	None	NEW	Animals.VfxInstance.s
+1084955488	3	ParticleEmitter	None	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.08 - MISC.I - SHOCK BUBBLE.Attachment.Bubble
+1084965356	3	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Effect.Part.Attachment.Wave
+1084997326	3	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Effect.Part.Attachment.Bits_Small
+1085001473	3	ParticleEmitter	None	yes	Particle Pack.Particle Pack.nova.Torso.Attachment.Flare
+11236466031	3	ParticleEmitter	None	NEW	VFX.VFX.itemVFX.ItemVFX_Blue.A.S
+113537259719531	3	ParticleEmitter	Grid8x8	NEW	FakeRootPart.Bone.001.Bone.002.fishhead.flys
+115257157082446	3	ParticleEmitter	Grid4x4	NEW	Gravity.Gravity attack.Floor.1.Impact6122
+11844402871	3	ParticleEmitter	Grid4x4	yes	Animals.VfxInstance.Pixel Puff FX
+11910560348	3	ParticleEmitter	Grid4x4	yes	Animals.Main.Weird Symbols 2
+12047070352	3	ParticleEmitter	None	NEW	VFX.VFX.RedSlash_VFX.A.S2
+121512187723923	3	ParticleEmitter	Grid4x4	NEW	Animals.Model.THead.Stylized Smoke 8
+12222002958	3	ParticleEmitter	None	yes	VFX..Torso.SpinningDots
+123759187865166	3	ParticleEmitter	Grid4x4	NEW	VfxInstance.rightrduck.aura2
+12390063093	3	ParticleEmitter	Grid8x8	NEW	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.03 - ELECTRICAL.B - ELECTRICITY 02.ELECTRIC
+126116867544189	3	ParticleEmitter	None	NEW	VfxInstance.CenterBurrito.burrito
+126685678214657	3	ParticleEmitter	None	yes	Emerald Colouring.Impact.Rainbow5
+12713360567	3	Beam	-	yes	VFX.Dummy.Torso.Beam
+128124707976588	3	ParticleEmitter	None	yes	Bow.Body.fine-smoke1
+129110349	3	ParticleEmitter	None	NEW	VFX.Folder.Model.MeshPart.ParticleEmitter
+129883392677393	3	ParticleEmitter	Grid8x8	NEW	Animals.Cube.041.Glitchy Interrobang
+131463195416325	3	ParticleEmitter	Grid4x4	NEW	Circle.002.fx1.ParticleEmitter
+132395520838872	3	ParticleEmitter	Grid4x4	yes	BackwardsSlash.Attachment.Dark Blue Slash
+132497194813536	3	ParticleEmitter	None	NEW	Animals.VfxInstance.s
+13295203227	3	ParticleEmitter	None	yes	Animals.Model.THead.Attachment.Drawn Spec
+133619974	3	ParticleEmitter	None	NEW	Particle Pack.Particles.Fire&Smoke.Smoke
+13450910969	3	ParticleEmitter	Grid2x2	yes	VfxInstance.stepfx.crescents1
+137710412554130	3	ParticleEmitter	Grid4x4	yes	VfxInstance.center.aura1
+138530606361750	3	ParticleEmitter	None	NEW	Stars.Stars.Part.Middle.Star12
+14152768329	3	ParticleEmitter	Grid4x4	yes	Circle.002.fx2.ParticleEmitter
+14595543880	3	ParticleEmitter	Grid4x4	yes	Particle Pack.The Golden Particle Pack.Anime.Wind-02.Main.Smoke1
+14702709700	3	ParticleEmitter	Grid4x4	NEW	VfxInstance.rightrduck.feather3
+14702928888	3	ParticleEmitter	Grid8x8	NEW	VfxInstance.redaura1
+15031356934	3	ParticleEmitter	Grid4x4	yes	Animals.Model.Cube.073.Lightning 2
+15441205775	3	ParticleEmitter	Grid4x4	NEW	RootPart.water4
+15484659082	3	ParticleEmitter	Grid4x4	NEW	VfxInstance.Right.aura3
+15990457929	3	ParticleEmitter	Grid4x4	yes	Particle Pack.Particle Pack (Water Based).Folder.Part.Water 4
+16503588946	3	ParticleEmitter	Grid4x4	yes	FireGun.FireGun.Body.Dust Expansion
+16509892607	3	ParticleEmitter	Grid4x4	yes	Animals.Cube.041.Small realistic energy burst
+16845320132	3	ParticleEmitter	Grid4x4	yes	Animals.Cube.005.Fire
+16845756972	3	ParticleEmitter	Grid4x4	NEW	Animals.VfxInstance.Fire11
+16849149076	3	ParticleEmitter	Grid4x4	NEW	Animals.VfxInstance.Fire24
+16865999711	3	ParticleEmitter	Grid4x4	NEW	Animals.Main.Water17
+16866196212	3	ParticleEmitter	Grid4x4	NEW	Water.Attachment.Water41
+16867368702	3	ParticleEmitter	Grid8x8	NEW	Stars.Stars.Part.Middle.Smoke11
+16867460128	3	ParticleEmitter	Grid8x8	yes	Bow.Body.Smoke27
+16878135657	3	ParticleEmitter	None	NEW	PinkBlueAura.Floor Att.Circle49
+16879845558	3	ParticleEmitter	None	yes	Stars.Stars.Part.Middle.Spec42
+16892272385	3	ParticleEmitter	None	yes	Lightning Projectile.Impact.Impact28
+16892305780	3	ParticleEmitter	None	yes	TargetCircle.TargetCircle.Impact.Impact37
+16892453445	3	Beam	-	yes	Stars.Stars.Part.Beams.Beam11
+16892605231	3	Beam	-	NEW	Stars.Stars.Part.Beams.Beam52
+16923007448	3	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.Slash-Impact-01.Main.SlashImpact1
+16924746286	3	ParticleEmitter	Grid4x4	yes	Animals.Cube.041.Moving Outward Burst
+17005504268	3	ParticleEmitter	Grid4x4	NEW	Lightning Projectile.Follow.Lightning10
+17005865240	3	ParticleEmitter	Grid4x4	yes	Lightning Projectile.Follow.Lightning30
+17086075673	3	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Anime.Shield-01.Main.ParticleEmitter
+17347330490	3	ParticleEmitter	Grid4x4	NEW	VfxInstance.Right.aura1
+17451596749	3	ParticleEmitter	Grid4x4	yes	Animals.RootPart.Dollar
+17551525124	3	ParticleEmitter	Grid4x4	NEW	VfxInstance.Right.aura2
+1771082037	3	Beam	-	NEW	VFX.Folder.Buso.Part.Attachment.Beam
+17721975233	3	ParticleEmitter	Grid2x2	yes	Animals.Meshes/DUDE_Cube.001 (2).giltch_2
+18140248952	3	ParticleEmitter	Grid4x4	yes	Constellation.3.Circular Smack
+1849531275	3	Beam	-	yes	Particle Pack.POF:RE AURA: Blue Heat.Torso.GlowBeam
+187823474	3	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Core.Shadow
+18838029119	3	ParticleEmitter	Grid4x4	NEW	VfxInstance.rightrduck.feather2
+200182847	3	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.nature.Torso.Attachment.ParticleEmitter
+241650934	3	ParticleEmitter	None	NEW	Particle Pack.Particles.Circles.FlashingBall
+241876428	3	ParticleEmitter	None	NEW	VFX.aura.HumanoidRootPart.Lines D
+242627515	3	ParticleEmitter	None	NEW	Particle Pack.Particles.Splatter.ParticleEmitter
+242627777	3	ParticleEmitter	None	NEW	Particle Pack.Particles.Splash.ParticleEmitter
+242837894	3	ParticleEmitter	None	yes	Particle Pack.Particles.Snow.ParticleEmitter
+242856226	3	ParticleEmitter	None	yes	Particle Pack.Particles.Heal.Heal
+242987017	3	ParticleEmitter	None	NEW	Particle Pack.Particles.FirewithSmoke.ParticleEmitter
+242995411	3	ParticleEmitter	None	NEW	Particle Pack.Particles.Nebula.ParticleEmitter
+242995494	3	ParticleEmitter	None	NEW	Particle Pack.Particles.Nebula.ParticleEmitter
+242996110	3	ParticleEmitter	None	NEW	Particle Pack.Particles.EmittingCircle.ParticleEmitter
+242996301	3	ParticleEmitter	None	NEW	Particle Pack.Particles.Spark.ParticleEmitter
+242998142	3	ParticleEmitter	None	NEW	Particle Pack.Particles.Spark.ParticleEmitter
+243043575	3	ParticleEmitter	None	NEW	Particle Pack.Particles.RainbowCircles.ParticleEmitter
+248764835	3	ParticleEmitter	None	yes	Particle Pack.Particles.LightningBolt.P2
+249482652	3	ParticleEmitter	None	NEW	Particle Pack.Particles.RainbowFluff.ParticleEmitter
+250186345	3	ParticleEmitter	None	yes	Particle Pack.Particle Pack.A PART WOAH.aura 1
+255079977	3	ParticleEmitter	None	NEW	Particle Pack.Particles.Bubbles.Bubbles
+284205403	3	ParticleEmitter	None	yes	VFX.Rainbow Star Periastron.Handle.BottomTrail.Flare
+286708119	3	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.Rain Effect.smoke.ParticleEmitter
+288392896	3	ParticleEmitter	None	yes	Part.ParticleEmitter
+290911066	3	ParticleEmitter	None	NEW	Blue and Red block flame.flame.smoke
+298947098	3	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.lightning god.Torso.Attachment.ParticleEmitter
+301261210	3	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Sparkling effect.ParticleEmitter
+32312686	3	ParticleEmitter	None	NEW	Particle Pack.Particles.Fire&Smoke.Fire
+347730682	3	ParticleEmitter	None	NEW	VFX.Folder.Jajanken Scissors.Right Arm.Attachment.sciro
+3517446796	3	Beam	-	yes	Particle Pack.Particle Pack.Core.Beam
+3524228573	3	ParticleEmitter	None	NEW	VFX.Folder.Particle5.Attachment.ParticleEmitter
+387290038	3	ParticleEmitter	None	yes	Particle Pack.Particles.Splash_3.Water
+387290414	3	ParticleEmitter	None	yes	Particle Pack.Particles.Splash_4.Water
+446111271	3	Beam	-	yes	VFX..Torso.Beam6
+4548000747	3	ParticleEmitter	None	NEW	VFX.Folder.Sword Hits.Attachment.Sparkz
+467188845	3	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.BlockEff.ParticleEmitter
+4728868369	3	ParticleEmitter	None	NEW	VFX.Folder.Stuff.Attachment.Wave
+5962401572	3	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.I - Jolts [C].Sparks
+6127799051	3	ParticleEmitter	None	NEW	VFX.Folder..Part.ParticleEmitter
+6127801331	3	ParticleEmitter	None	NEW	VFX.Folder..Part.ParticleEmitter
+6127803507	3	ParticleEmitter	None	NEW	VFX.Folder..Part.ParticleEmitter
+6127805444	3	ParticleEmitter	None	NEW	VFX.Folder..Part.ParticleEmitter
+6127835958	3	ParticleEmitter	None	yes	VFX.Folder..Part.ParticleEmitter
+619393574	3	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Core.ParticleEmitter
+6255933390	3	ParticleEmitter	None	NEW	VFX.Folder.Model.JanKenPO.Attachment.KEN
+6659325109	3	ParticleEmitter	None	NEW	VFX.Aura.Torso.circle waves2
+669133414	3	ParticleEmitter	None	yes	Particle Pack.Particle Pack.angelic.Torso.Attachment.down
+6703717304	3	ParticleEmitter	None	NEW	VFX.Folder.Model.JanKenPO.Attachment.air
+6886859912	3	ParticleEmitter	None	NEW	VFX.Folder.Model.JanKenPO.Attachment.JAN2
+6887149763	3	ParticleEmitter	None	NEW	VFX.Folder.Model.JanKenPO.Attachment.KEN
+6911121178	3	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.SwordBarrageEff.MiscEffects.ParticleEmitter
+100038166504003	2	ParticleEmitter	Grid4x4	NEW	VfxInstance.lightning3
+10152227229	2	ParticleEmitter	None	NEW	VFX.VFX.Suna Spikes.Suna Tornado.A.T
+10189639437	2	ParticleEmitter	None	NEW	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.04 - BLOOD.D - POOLING BLOOD [A].MIDDLE.BLOOD02
+10234757197	2	Beam	-	NEW	Particle Pack.POF:RE AURA: Blue Heat.Torso.Flush
+102472052965646	2	ParticleEmitter	Grid4x4	yes	Animals.TTorso.Scribbles
+102627867105014	2	ParticleEmitter	None	NEW	Lightning Projectile.Follow.Flares1
+10365554384	2	Beam	-	yes	VFX..Torso.Beam3
+1038411245	2	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Fire.Particles
+10435576555	2	ParticleEmitter	None	NEW	VFX.aura.HumanoidRootPart.Attachment.Energy Flare
+10517580193	2	Beam	-	NEW	VFX.VFX.LastPrismVFX.MMain3
+105185967968678	2	Beam	-	yes	Circle.LobbyCircle.A2.BeamSwirl
+10528782340	2	Beam	-	yes	VFX..Torso.Beam
+10547263850	2	ParticleEmitter	Grid8x8	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.03 - ELECTRICAL.H - LIGHTNING BOLT 02.MIDDLE.ELECTRIC
+10547286472	2	ParticleEmitter	Grid8x8	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.03 - ELECTRICAL.G - LIGHTNING BOLT 01.MIDDLE.ELECTRIC
+10558425570	2	ParticleEmitter	None	yes	VFX.VFX.YAMI AURA GIVEAWAY 100 SUBS.VFX.A.s
+106225548757766	2	ParticleEmitter	None	NEW	IceGun.IceGun.Tip.Flare63New
+107491966857715	2	ParticleEmitter	None	NEW	Animals.Hair.Blurry Star Impact
+107694518971091	2	ParticleEmitter	None	NEW	VfxInstance.notes2
+107737100947667	2	ParticleEmitter	Grid4x4	NEW	VfxInstance.fire2
+10825260637	2	ParticleEmitter	None	yes	VFX.Aura.Torso.slash1
+1084963972	2	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Core.Attachment.Wave
+1084969783	2	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Model.Black Hole.Attachment.Vortex_Bits
+1084996536	2	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Core.Attachment.Wave
+10889253365	2	ParticleEmitter	None	NEW	Model.StarterPack.Power Up.Script.ef.Main.Crescents
+109288132680706	2	ParticleEmitter	Grid4x4	NEW	Sphere.fx.chrome2
+11037770108	2	ParticleEmitter	None	yes	TargetCircle.TargetCircle.Impact.Impact432
+110544581884796	2	ParticleEmitter	Grid4x4	yes	Animals.luckyblock.075.Numbers Glitched
+11197617950	2	ParticleEmitter	None	yes	VFX.Aura.Torso.Smoke
+11197917329	2	ParticleEmitter	None	yes	VFX.Aura.Torso.Specs
+11198241185	2	ParticleEmitter	None	yes	VFX.Aura.Torso.Shockwave
+112043969867945	2	ParticleEmitter	None	NEW	Note1Mini.Impact.Ground18
+112175595505809	2	ParticleEmitter	Grid4x4	yes	VfxInstance.center.aura4
+112968636104375	2	ParticleEmitter	Grid4x4	NEW	Halloween.Orange Halloween.Core.Thaw blob 4x4 2
+112970868345949	2	ParticleEmitter	Grid4x4	NEW	VfxInstance.aura2
+113083314207224	2	Trail	-	yes	Space projectile.Beam81
+1135136643	2	Beam	-	yes	VFX.Folder.Buso.Part.Attachment.Beam
+11351949068	2	ParticleEmitter	None	NEW	VFX.VFX.Vortex_FreeVFX.HumanoidRootPart.A.Swirl
+11353163220	2	ParticleEmitter	Grid2x2	yes	VfxInstance.floorfx.rock1
+11368109749	2	ParticleEmitter	None	NEW	VFX.vfx.FireVortexVFX.A.Star
+11395089850	2	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Big.Explosion-01.Main.Fire1
+11422906331	2	ParticleEmitter	None	NEW	Model.StarterPack.Power Up.Script.ef.Main.Crescents
+11518060690	2	ParticleEmitter	None	NEW	VFX.Aura.Torso.Crescents1
+11548572707	2	ParticleEmitter	None	yes	VFX.Aura.Torso.Crescents
+11654629597	2	ParticleEmitter	None	NEW	Tengen.Part.Attachment.ParticleEmitter
+11724309239	2	ParticleEmitter	None	yes	Cube.aura3
+117532564292712	2	ParticleEmitter	Grid4x4	NEW	VfxInstance.firepart.fire2
+11828552375	2	ParticleEmitter	Grid8x8	yes	Animals.Main.floor.ParticleEmitter
+118641183	2	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.Part.ParticleEmitter
+1190623231	2	Beam	-	NEW	Particle Pack.Particle Pack.Waterfall.Water
+119297385305462	2	ParticleEmitter	None	NEW	VfxInstance.jobapp
+119408494827678	2	ParticleEmitter	None	yes	Space projectile.Impact.Galaxy Impact
+11965967875	2	ParticleEmitter	None	NEW	VFX.VFX.FREE VFX.A.S
+119699604516082	2	ParticleEmitter	None	NEW	VfxInstance.notes3
+11973936966	2	ParticleEmitter	None	yes	Particle Pack.The Golden Particle Pack.Anime.ForceField-Break-01.Main.Break2
+119843414736751	2	ParticleEmitter	None	NEW	VfxInstance.ParticleEmitter
+12090248314	2	ParticleEmitter	None	yes	Animals.Model.Cube.144.star1.Star
+12188469991	2	ParticleEmitter	None	yes	Particle Pack.Particle Pack (Water Based).Folder.Part.PulseRipple
+12350056117	2	ParticleEmitter	Grid4x4	yes	VfxInstance.aura2
+12362727262	2	ParticleEmitter	None	yes	VFX.Dummy.Torso.Attachment1512.Star
+123830728483153	2	ParticleEmitter	None	NEW	Orbs.Stasr.Attachment.Chrome Plus
+12402875536	2	ParticleEmitter	None	yes	IceBullet.Impact.Impact221
+124990385498423	2	Beam	-	NEW	Circle.LobbyCircle.A0.BeamLinear
+125613755132448	2	ParticleEmitter	Grid4x4	NEW	Animals.THead.Attachment.Pixel Meow
+126275989641021	2	ParticleEmitter	Grid4x4	yes	Animals.TTorso.Lightning2
+12656890347	2	ParticleEmitter	Grid8x8	yes	VfxInstance.fx.Shimmying Fog Circle
+12685367098	2	ParticleEmitter	None	yes	Particle Pack.The Golden Particle Pack.Big.Tornado-01.Main.Windspin3
+127236940131342	2	ParticleEmitter	Grid4x4	NEW	VfxInstance.aura3
+1276468232	2	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Part.ParticleEmitter
+12781800668	2	Beam	-	NEW	Particle Pack.The Golden Particle Pack.Auras.RNG-Aura-02.HumanoidRootPart.Right.Beam
+12781812529	2	Beam	-	yes	Particle Pack.The Golden Particle Pack.Auras.RNG-Aura-01.HumanoidRootPart.BeamAttachment.Beam
+12782553831	2	ParticleEmitter	Grid4x4	yes	Particle Pack.The Golden Particle Pack.Anime.Realistic-Explosion-01.Main.ParticleEmitter
+133520287041814	2	ParticleEmitter	None	NEW	Note1Mini.Impact.Thin
+13361217146	2	Beam	-	NEW	VFX.VFX.LastPrismVFX.Main2
+13366434456	2	ParticleEmitter	None	yes	Pastel Explosion.VFX.4
+133695561375357	2	ParticleEmitter	None	NEW	VfxInstance.fruits
+1337243068	2	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Part.ParticleEmitter
+13378758969	2	Beam	-	NEW	VFX..Torso.Beam2
+13412718273	2	ParticleEmitter	Grid4x4	yes	FireGun.FireGun.Tip.Smoother Fading Slash
+1350523412	2	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Part.ParticleEmitter
+13580350953	2	ParticleEmitter	None	yes	Pastel Explosion.VFX.2
+13612525166	2	ParticleEmitter	Grid4x4	yes	Animals.LuckyTorso.Particle.BezierCurve
+13634052022	2	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.ForceField-Break-01.Main.Break4
+13676340630	2	ParticleEmitter	Grid4x4	yes	Slash Example.Attachment.specs
+13717823765	2	ParticleEmitter	Grid4x4	yes	FireGun.FireGun.Tip.RightUp Smoke
+13723073657	2	ParticleEmitter	None	NEW	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.07 - STRIKES & EFFECTS.D - QUICKSTEP.FWOOSH
+137512128	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Watermelon.Melon
+13802408466	2	ParticleEmitter	Grid4x4	yes	Animals.kevko.002.VFXinstance.Petali
+13803462600	2	ParticleEmitter	Grid8x8	yes	VfxInstance.specs1
+13887114225	2	ParticleEmitter	None	yes	Animals.THead.Dots
+13972642464	2	ParticleEmitter	Grid4x4	yes	IceGun.IceGun.Tip.Chromatic2
+13992057187	2	ParticleEmitter	Grid8x8	yes	Particle Pack.Particle Pack (Water Based).Folder.Part.Pulse
+14006783533	2	ParticleEmitter	None	yes	Particle Pack.The Golden Particle Pack.Auras.RNG-Aura-02.HumanoidRootPart.Right.Star
+14050565084	2	ParticleEmitter	Grid4x4	yes	Animals.kevko.002.VFXinstance.Fire1
+14050828219	2	Beam	-	yes	Circle.LobbyCircle.A4.BeamGrid
+14061881330	2	ParticleEmitter	Grid4x4	yes	Animals.nizari.010.Aura
+14111022442	2	ParticleEmitter	Grid8x8	yes	RootPart.floor.wave2
+14163162698	2	ParticleEmitter	Grid4x4	yes	Particle Pack.The Golden Particle Pack.Heads.Flamming-Eyes-01.EyeL.RedGlow1
+14379744080	2	ParticleEmitter	Grid4x4	yes	Gravity.Gravity attack.Middle.Shorter impact 2
+14476165199	2	ParticleEmitter	Grid4x4	yes	RootPart.floor.wave1
+14619167655	2	ParticleEmitter	None	yes	VFX.vfx.DarknessBallPart.B.Star
+152931948	2	ParticleEmitter	None	NEW	VFX.VFX.Black Hole.A.BG1
+15423151910	2	ParticleEmitter	Grid4x4	NEW	Animals.TTorso.Attachment.Lines
+15438447436	2	ParticleEmitter	Grid4x4	yes	IceGun.IceGun.Core.Star Flipbook
+15452013947	2	ParticleEmitter	None	yes	Circle.002.stars1
+15481334255	2	ParticleEmitter	Grid4x4	yes	Animals.TTorso.Thin Scribbling
+15619582736	2	ParticleEmitter	Grid2x2	yes	Animals.nizari.010.Cover
+15960293906	2	ParticleEmitter	Grid8x8	yes	Animals.Meshes/DUDE_Cube.001 (2).Space Energy
+16510062597	2	ParticleEmitter	None	yes	Animals.RootPart.Attachment.Cross
+16511071584	2	ParticleEmitter	Grid8x8	yes	End.Snowfall
+16664675233	2	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Big.Lighting-01.Main.Lighting1
+16670162492	2	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Big.Tornado-01.Main.Impact2
+16708557658	2	ParticleEmitter	Grid4x4	yes	Particle Pack.Particle Pack (Water Based).Folder.Part.water 7
+16866031614	2	ParticleEmitter	Grid8x8	NEW	Water.Attachment.Water23
+16866055035	2	ParticleEmitter	Grid8x8	NEW	WaterImpact.Impact.Water27
+16867354344	2	ParticleEmitter	Grid4x4	NEW	Gravity.Gravity attack.Stylized Smoke65 fading
+16867514432	2	ParticleEmitter	Grid4x4	yes	Lightning Projectile.Impact.Smoke37
+16877851515	2	ParticleEmitter	Grid4x4	yes	Spawn.Attachment.Circle4
+16879800718	2	ParticleEmitter	None	yes	Circle.LobbyCircle.Floor.SquareDebris2
+16892268625	2	ParticleEmitter	None	yes	Lightning Projectile.Impact.Impact27
+16892284280	2	ParticleEmitter	None	NEW	FireGun.FireGun.Tip.Impact31
+16940415246	2	ParticleEmitter	Grid4x4	yes	Constellation.3.Thin Fading Crescent 2
+16951115765	2	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Anime.Portal-01.Main.PortalOutline
+16951208736	2	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Anime.Portal-01.Main.PortalSuck
+16955854038	2	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Big.Ball-01.Main.Ash1
+16956515291	2	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Heads.Glowing-Eyes-01.EyeL.RedGlow1
+17000896359	2	ParticleEmitter	Grid4x4	yes	PinkBlueAura.Body Att.Mirrored Shockwave
+17005508236	2	ParticleEmitter	Grid4x4	NEW	Animals.nizari.010.Lightning
+17045688562	2	ParticleEmitter	Grid4x4	NEW	VfxInstance.fire1
+17062426399	2	ParticleEmitter	Grid4x4	yes	Pastel Explosion.VFX.6
+17063077953	2	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.Splash-01.Main.ParticleEmitter
+17087331428	2	Beam	-	NEW	Particle Pack.The Golden Particle Pack.Auras.RNG-Aura-02.HumanoidRootPart.Right.Beam
+17087884204	2	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Anime.Realistic-Explosion-01.Main.ParticleEmitter
+17323225068	2	ParticleEmitter	Grid4x4	yes	Animals.TTorso.Attachment.Circle4
+17347352758	2	ParticleEmitter	Grid4x4	NEW	VfxInstance.water2
+173642823	2	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Core.ParticleEmitter
+176677966	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Blood.Blood
+177349309	2	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Part.ParticleEmitter
+17759687835	2	ParticleEmitter	Grid4x4	NEW	VfxInstance.star1
+178806409	2	ParticleEmitter	None	NEW	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.01 - FLAMES.A - CANDLELIGHT.MIDDLE.CANDLELIGHT
+1847258023	2	ParticleEmitter	None	yes	Animals.luckyblock.103.Flare3
+205898768	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Scope.ParticleEmitter
+241673642	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Electricity.ParticleEmitter
+241779220	2	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.Part.Blood3
+241992237	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Nebula.ParticleEmitter
+242092404	2	ParticleEmitter	None	NEW	Particle Pack.Particles.CandleFlame.ParticleEmitter
+242094769	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Element.ParticleEmitter
+242121575	2	ParticleEmitter	None	NEW	Particle Pack.Particles.RainFall.Rain_Fall.ParticleEmitter
+242213983	2	ParticleEmitter	None	yes	Particle Pack.Particles.Ghosts.ParticleEmitter
+242223105	2	ParticleEmitter	None	yes	Particle Pack.Particles.Skulls.ParticleEmitter
+242627719	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Splash.ParticleEmitter
+242627879	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Bubble_Broken.ParticleEmitter
+242986104	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Fire.ParticleEmitter
+242986555	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Fire_Pulsating.ParticleEmitter
+242986608	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Fire.ParticleEmitter
+242986900	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Fire.ParticleEmitter
+242995209	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Fire.ParticleEmitter
+242995654	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Explosion.ParticleEmitter
+242995810	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Nebula.ParticleEmitter
+242996676	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Splash.ParticleEmitter
+243005406	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Cluster_1.ParticleEmitter
+243005567	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Cluster_3.ParticleEmitter
+243005838	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Cluster_2.ParticleEmitter
+243042003	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Fire_Green.ParticleEmitter
+243132757	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Drop.ParticleEmitter
+243134750	2	ParticleEmitter	None	NEW	Particle Pack.Particles.QuestionMarks.ParticleEmitter
+244514357	2	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Explosion.Particles
+245951454	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Vortex.ParticleEmitter
+247236503	2	ParticleEmitter	None	NEW	Lava Particle.Splash.ParticleEmitter
+248294226	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Cloud.Cloud
+249478658	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Electricity_Fuzzy.ParticleEmitter
+249481416	2	ParticleEmitter	None	NEW	Particle Pack.Particles.RainbowVortex.ParticleEmitter
+255513981	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Electricity.ParticleEmitter
+272050333	2	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.HitEff3.splode.Particle2
+2790962970	2	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.Wind Effects.Leaves.ParticleEmitter
+2850138336	2	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.D - Multi-Hit 01.Multi Hits
+286247624	2	ParticleEmitter	None	yes	Particle Pack.Particles.Explosion.ParticleEmitter
+286247665	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Explosion.ParticleEmitter
+292289455	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Smoke.ParticleEmitter
+299413210	2	ParticleEmitter	None	NEW	Particle Pack.Particles.GalaxyStar.ParticleEmitter
+3013797902	2	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.lightning god.Torso.Attachment.ParticleEmitter
+302958406	2	ParticleEmitter	None	NEW	VFX.Folder.Electrocuted.Torso.Attachment.ParticleEmitter
+304846479	2	ParticleEmitter	None	NEW	VFX.Rainbow Star Periastron.Server.VaporizePart.Disintegreate
+3060556198	2	ParticleEmitter	None	yes	Animals.luckyblock.103.Flare1
+3113323162	2	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Part.ParticleEmitter
+3211146752	2	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Part.ParticleEmitter
+3339563854	2	ParticleEmitter	None	NEW	VFX.Folder.Part.ParticleEmitter
+3386621521	2	ParticleEmitter	None	NEW	VFX.Folder.Tech Sphere.Bubble.Attachment.Center
+346519018	2	ParticleEmitter	None	yes	Particle Pack.Particles.Fire.ParticleEmitter
+358965513	2	ParticleEmitter	None	yes	Particle Pack.Particles.Flame.Flame
+38852608	2	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Part.ParticleEmitter
+4464710465	2	Beam	-	NEW	VFX..Torso.Glow
+4507224751	2	ParticleEmitter	None	NEW	VFX.Folder.Model.attack skill.skill launch hand beam.Center.Background Detail
+4581839269	2	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.SwordHitEff2.Attachment.BloodHit
+4585154705	2	ParticleEmitter	None	NEW	VFX.Folder.Part.Attachment.sparks
+4662320382	2	ParticleEmitter	None	NEW	VFX..Aura.Moon.Stars
+4726930095	2	ParticleEmitter	None	NEW	VFX.Folder.Part.Attachment.Main Effect
+479944195	2	ParticleEmitter	None	NEW	Particle Pack.Particles.NightSky.Moon
+4998927913	2	ParticleEmitter	None	NEW	VFX.Folder.BasicHit.KnockbackParticle.ParticleEmitter
+5238525822	2	ParticleEmitter	None	NEW	VFX.Folder.Block.HumanoidRootPart.Attachment.Parti1
+5513790059	2	ParticleEmitter	None	NEW	VFX.Folder.Pull.Lines.ParticleEmitter
+5898511947	2	ParticleEmitter	None	NEW	VFX.Folder.Model.Part.1
+5942218263	2	Beam	-	NEW	VFX.Folder.MeshPart.Beam
+603193846	2	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Core.Fire
+6149990816	2	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.BlockEff.Hit
+624634365	2	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Fire.Smoke
+627050605	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Leaf.ParticleEmitter
+6280384227	2	ParticleEmitter	None	NEW	VFX.Folder.BasicHit.Attachment.ParticleEmitter
+6390608047	2	ParticleEmitter	None	NEW	VFX.Folder.Parry burst.Attachment.dots
+6428770095	2	Beam	-	NEW	VFX.Folder.Model.Model.Model.Part.Beam
+6486908530	2	ParticleEmitter	None	NEW	VFX.Folder.BasicHit.Attachment.ParticleEmitter3
+6489454124	2	ParticleEmitter	None	NEW	VFX.Folder.BasicHit.Attachment.ParticleEmitter4
+6497432385	2	ParticleEmitter	None	NEW	VFX.Folder.Model.Impact.Impact
+65419645	2	ParticleEmitter	None	NEW	Particle Pack.Particles.Banana.Banana
+6564161415	2	ParticleEmitter	None	NEW	VFX.Folder.Model.Impact.Glow
+6601476680	2	ParticleEmitter	None	NEW	VFX.Folder.Model.Impact.Impact2
+6760190948	2	ParticleEmitter	None	NEW	VFX.Folder.Model.VFXHolder.One.C
+6771131510	2	ParticleEmitter	None	NEW	VFX.VFX.Black Hole.A.S1
+6779878570	2	ParticleEmitter	None	NEW	VFX.Folder.Pull.Rage Pull.Attachment.Small Impacts 2
+6781947608	2	ParticleEmitter	None	yes	VFX.Folder.HealAoe.D
+6801156215	2	ParticleEmitter	None	NEW	VFX.Folder.R6.HumanoidRootPart.Guard.Reverb
+6805553497	2	ParticleEmitter	None	NEW	VFX.Folder.SSJGCharge.Wind.Wind1
+6820835549	2	ParticleEmitter	None	NEW	VFX.Folder.Pull.Rage Pull.Attachment.Lines2
+6842610167	2	ParticleEmitter	None	NEW	VFX.Folder.SSJ3.Lightning.Form_Aura
+6874938467	2	ParticleEmitter	None	NEW	VFX.Folder.Slashes.P.circle2
+6887003614	2	ParticleEmitter	None	NEW	VFX.Folder.Model.JanKenPO.Attachment.KEN
+6887527039	2	ParticleEmitter	None	NEW	VFX.Folder.Model.JanKenPO.Attachment.PO2
+6930625149	2	ParticleEmitter	None	yes	VFX.Folder.Blocked.Torso.Attachment.Extrude
+6943856265	2	ParticleEmitter	None	NEW	VFX.Folder.... (truncated)
+100448991779680	1	ParticleEmitter	None	NEW	Astral Copy.2.Ground22
+101431941264576	1	ParticleEmitter	None	NEW	Animals.LuckyTorso.Attachment.Burger
+10171855090	1	Beam	-	NEW	VFX.VFX.Radical_Beam.Main3
+102071926154708	1	ParticleEmitter	None	yes	VfxInstance.dust1
+102145598777345	1	ParticleEmitter	Grid4x4	yes	Cube.015.aura2
+10222328452	1	ParticleEmitter	None	NEW	VFX.VFX.YAMI AURA GIVEAWAY 100 SUBS.VFX.trace
+10242551912	1	Beam	-	yes	VFX.VFX.Radical_Beam.Main1
+103320631160808	1	ParticleEmitter	Grid4x4	yes	Animals.luckyblock.103.Glitch2
+10357935135	1	ParticleEmitter	None	yes	Astral Copy.Impact.Impact471
+10365552478	1	ParticleEmitter	None	yes	VFX..Torso.Ring.ThirdRing
+104165450969405	1	ParticleEmitter	Grid4x4	NEW	Animals.Model.THead.Attachment.Shard
+104749780941141	1	ParticleEmitter	None	NEW	Animals.Tursu.Pizza
+104888060261813	1	ParticleEmitter	Grid4x4	yes	Circle.LobbyCircle.Bottom.Chromatic Water Fog
+10536350143	1	ParticleEmitter	Grid8x8	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.06 - CUTS & ARCS.C - SLASH STRIKE.CUTS
+10567383038	1	ParticleEmitter	None	NEW	VFX.aura.HumanoidRootPart.Specs
+106176780591471	1	ParticleEmitter	Grid4x4	yes	VfxInstance.aura3
+106271356693626	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.floorfx.smoke1
+107030884578404	1	ParticleEmitter	None	NEW	VfxInstance.fish
+107367900604331	1	ParticleEmitter	None	NEW	Part.Tickets
+107393370634518	1	ParticleEmitter	Grid4x4	NEW	Sphere.fx.circles2
+107744537625422	1	ParticleEmitter	Grid4x4	NEW	Animals.THead.Attachment.WaterBezier01
+108270101876122	1	ParticleEmitter	None	NEW	Sword.Sword.Core.Flare16New
+108469105575664	1	ParticleEmitter	None	NEW	VfxInstance.melonslice1
+1084959112	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Core.Attachment.Bolts
+1084959583	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Core.Attachment.Bolts
+1084987899	1	ParticleEmitter	None	yes	Model.StarterPack.Power Up.Script.aura2.Smoke3
+108579183502116	1	ParticleEmitter	None	NEW	VfxInstance.pencils
+108973745165982	1	ParticleEmitter	None	NEW	VfxInstance.orange2
+10927170198	1	ParticleEmitter	None	yes	Particle Pack.The Golden Particle Pack.Anime.Slashes-01.Main.Slashes1
+109285242951277	1	ParticleEmitter	Grid4x4	NEW	Animals.LuckyTorso.Attachment.Debris
+109465571378879	1	ParticleEmitter	Grid4x4	NEW	Sphere.fx.chrome1
+10959459515	1	ParticleEmitter	None	NEW	VFX.VFX.FireGroundVFX.A.Star
+109985324958700	1	ParticleEmitter	None	NEW	Constellation.3.Halftone
+11137621942	1	ParticleEmitter	Grid2x2	yes	Particle Pack.Model.Heat Lightning.Torso.Attachment.Zap
+11155927496	1	ParticleEmitter	None	yes	Particle Pack.The Golden Particle Pack.Anime.Slashes-01.Cracks.SlashesCrack
+11163763158	1	ParticleEmitter	Grid4x4	yes	Animals.TTorso.Emitt.ParticleEmitter
+11189071174	1	ParticleEmitter	Grid2x2	yes	Particle Pack.Model.Heat Lightning.Aura.Electricity
+11189077263	1	ParticleEmitter	Grid2x2	NEW	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.06 - CUTS & ARCS.F - ARC SLASHES 02.CUTS
+11284817648	1	ParticleEmitter	None	NEW	VFX.Aura.Torso.Lightning
+11341694984	1	ParticleEmitter	Grid2x2	NEW	VFX.aura.Torso.Light1
+1134824633	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+113838994	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Roblox.Roblox
+11386089585	1	ParticleEmitter	Grid8x8	NEW	Particle Pack.Particle Pack.FireAura.ParticleEmitter
+11395090403	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Big.Explosion-01.Main.Fire2
+11395118687	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Big.Explosion-01.Main.Fire3
+11410198998	1	ParticleEmitter	None	NEW	VFX.VFX.Suna Spikes.Suna Tornado.A.Main
+114334325191486	1	ParticleEmitter	Grid4x4	NEW	FakeRootPart.Bone.001.Bone.008.Head.firespit.fire3
+11458438415	1	ParticleEmitter	Grid8x8	yes	Animals.Main.floor.ParticleEmitter
+11515478646	1	ParticleEmitter	Grid4x4	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.03 - ELECTRICAL.A - ELECTRICITY 01.ELECTRIC
+115177254017876	1	ParticleEmitter	Grid4x4	NEW	Animals.Model.THead.FirePix
+11548493803	1	ParticleEmitter	None	NEW	VFX.Aura.Torso.Main
+115658441883788	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.floorfx.drops2
+116219056343455	1	ParticleEmitter	Grid2x2	NEW	VfxInstance.rocks1
+11622450564	1	ParticleEmitter	Grid4x4	yes	VfxInstance.aura1
+117020461605953	1	ParticleEmitter	None	NEW	VfxInstance.bamboo
+11854613172	1	ParticleEmitter	Grid4x4	yes	Animals.Model.THead.PixelSplash
+11866632577	1	ParticleEmitter	Grid4x4	yes	Animals.LuckyTorso.Realistic Smoke Burst
+118678324923100	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.aura1
+119467704696184	1	ParticleEmitter	None	NEW	VfxInstance.footballs
+120423580860180	1	ParticleEmitter	None	NEW	VfxInstance.lemonslices
+120800804052508	1	ParticleEmitter	Grid4x4	NEW	Sphere.fx.circles1
+12094495797	1	ParticleEmitter	Grid4x4	yes	VFX.Dummy.Torso.Attachment15.Swirls
+12144047227	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.Wind-02.Main.Smoke2
+1215684307	1	ParticleEmitter	None	NEW	VFX.VFX/Jump Trail Pack.Particles.ParticleEmitter
+12191903502	1	Beam	-	yes	VFX.Dummy.Torso.Beam3
+122108197100564	1	ParticleEmitter	None	NEW	WaterImpact.Impact.Water
+12239789629	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.ForceField-Break-01.Main.Break1
+12250428891	1	ParticleEmitter	Grid8x8	yes	Particle Pack.PARTICLE PACK by ReiAkaris.PACKS.08 - PORTAL [B].MIDDLE.STARS
+123310848	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+12356442287	1	ParticleEmitter	Grid4x4	yes	Animals.luckyblock.075.Low res gray smoke
+12363987772	1	ParticleEmitter	None	yes	Animals.TTorso.Emitt.ParticleEmitter
+12385813444	1	ParticleEmitter	None	yes	Animals.Main.Attachment.Impact252
+12386386944	1	ParticleEmitter	None	yes	Animals.THead.Attachment.Star147
+12386392796	1	ParticleEmitter	None	yes	FireGun.FireGun.Core.Flare137New
+12390081661	1	ParticleEmitter	Grid8x8	NEW	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.03 - ELECTRICAL.D - ELECTRICITY 04.ELECTRIC
+12390096354	1	ParticleEmitter	Grid8x8	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.03 - ELECTRICAL.E - ELECTRICITY 05.ELECTRIC
+12390113643	1	ParticleEmitter	Grid8x8	NEW	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.03 - ELECTRICAL.F - ELECTRICITY 06.MIDDLE.ELECTRIC
+12390165968	1	ParticleEmitter	Grid8x8	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.06 - CUTS & ARCS.B - SLASHES 01.CUTS
+12390183964	1	ParticleEmitter	Grid8x8	yes	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.06 - CUTS & ARCS.D - MULTIPLE SLASHES.CUTS
+123934808723041	1	ParticleEmitter	None	yes	Space projectile.Middle.Star12
+124005197513236	1	ParticleEmitter	None	NEW	Circle.LobbyCircle.Floor.SpecCircle2
+124269990380749	1	ParticleEmitter	Grid4x4	NEW	Animals.Model.THead.Attachment.Shock
+12447064407	1	ParticleEmitter	Grid4x4	yes	VfxInstance.redaura1
+125209987989403	1	ParticleEmitter	None	NEW	Animals.TTorso.Frog
+1254263003	1	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.angelic.Torso.Attachment.stuff
+125560028637299	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.aura2
+12572542650	1	ParticleEmitter	None	yes	VfxInstance.dust3
+125763891971628	1	ParticleEmitter	None	yes	Bow.Star bow.Middle.Flare45New
+125786759202545	1	ParticleEmitter	None	NEW	VfxInstance.center.glare1
+12656840930	1	ParticleEmitter	Grid4x4	NEW	VFX.Dummy.Torso.Attachment15.Aura
+1266209505	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.HitEff3.splode.Shockwave
+127173199797929	1	ParticleEmitter	Grid8x8	NEW	VfxInstance.bubbles2
+127359278390220	1	ParticleEmitter	None	NEW	VfxInstance.orange1
+127408540362062	1	ParticleEmitter	None	NEW	Old Fireball.Impact.Ground33
+1274378728	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+1274380363	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+12781780964	1	Beam	-	yes	Particle Pack.The Golden Particle Pack.Beams.Lava-01.Main.Beam
+127984119352635	1	ParticleEmitter	None	NEW	Animals.Main.Attachment.SpecialFlare
+12800353201	1	ParticleEmitter	Grid4x4	yes	Animals.LuckyTorso.Attachment.Fir
+128198741650184	1	ParticleEmitter	Grid8x8	NEW	VfxInstance.bubbles
+129396511735929	1	ParticleEmitter	Grid4x4	NEW	Animals.Model.THead.Attachment.Slash3
+12945767865	1	ParticleEmitter	None	yes	Sphere.fx.intake1
+12962005168	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.redaura2
+12996830609	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.03 - ELECTRICAL.I - ELECTRIC BURST.MIDDLE.ELECTRIC
+13008240253	1	ParticleEmitter	None	yes	VFX.VFX.MonaBurstVFX.StartUp.BG
+130901038399601	1	ParticleEmitter	None	NEW	Animals.LuckyTorso.Banana
+130966341311174	1	ParticleEmitter	Grid4x4	NEW	Animals.Main.Attachment.Dark Glowing Energy Slash
+131264945790137	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.aura2
+131781257019719	1	ParticleEmitter	None	NEW	Animals.THead.Bat
+13181197865	1	ParticleEmitter	Grid4x4	yes	Animals.Tursu.Flame
+13189667061	1	ParticleEmitter	Grid4x4	yes	VFX..Torso.MidAttachment.Debris2
+132184538139052	1	ParticleEmitter	None	NEW	IceGun.IceGun.Tip.Fancy
+13272047385	1	ParticleEmitter	None	NEW	Pastel Explosion.VFX.wind
+13280058094	1	ParticleEmitter	None	NEW	VfxInstance.floorfx.speed3
+13280169445	1	ParticleEmitter	None	yes	Pastel Explosion.VFX.wind
+133078235	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Drop.Drop
+133122032678320	1	ParticleEmitter	None	NEW	Animals.Model.THead.Attachment.Smooth Sun Ray Lens Flare
+13312871240	1	ParticleEmitter	None	yes	Astral Copy.2.Impact208
+133366514440748	1	ParticleEmitter	Grid4x4	yes	VfxInstance.fx.ParticleEmitter
+133448532858959	1	ParticleEmitter	Grid8x8	NEW	Animals.TTorso.Sign
+133905848971961	1	ParticleEmitter	None	NEW	Animals.Model.THead.Attachment.Unique Halftone 2
+134254043650523	1	ParticleEmitter	Grid4x4	yes	Space.Space area.Energy Vague
+13452273491	1	ParticleEmitter	Grid4x4	yes	Astral Copy.2.Unfinished fade
+13463779259	1	ParticleEmitter	None	yes	Constellation.3.Impact524
+13463792226	1	ParticleEmitter	None	yes	Pastel Explosion.VFX.10
+134688272859101	1	ParticleEmitter	Grid4x4	yes	VfxInstance.square1
+134745917831310	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.aura1
+13521633748	1	ParticleEmitter	Grid4x4	yes	Animals.TTorso.Attachment.Pulse
+135611124886147	1	ParticleEmitter	Grid8x8	yes	VfxInstance.splash
+13640478484	1	ParticleEmitter	None	NEW	VFX.VFX.Vortex_FreeVFX.HumanoidRootPart.A.Imp
+136488378522949	1	ParticleEmitter	None	yes	TargetCircle.TargetCircle.Circle.Prism Circle
+13675373197	1	ParticleEmitter	Grid4x4	yes	Slash Example.Attachment.bubble
+13675402560	1	ParticleEmitter	None	yes	Slash Example.Attachment.star
+13712002093	1	ParticleEmitter	None	yes	VFX..Torso.MidAttachment.IncomingDots
+13771290435	1	ParticleEmitter	Grid4x4	yes	Particle Pack.The Golden Particle Pack.Big.Lighting-01.Lighting.Lightning
+137773738074078	1	ParticleEmitter	None	NEW	VfxInstance.avocado
+13780268621	1	ParticleEmitter	Grid4x4	yes	VfxInstance.stepfx.windpush4
+137896782984286	1	ParticleEmitter	None	NEW	Animals.LuckyTorso.Particle.Spec1
+1379899761	1	Beam	-	yes	VFX..Torso.BottomMain.Beam
+138209242993782	1	ParticleEmitter	Grid4x4	yes	VfxInstance.aura2
+138432286145923	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.floorfx.smokeup2
+13860813383	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.Tung.lightning1
+138641130965906	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.aura2
+13890082	1	ParticleEmitter	None	NEW	VFX.Folder. .Healed.Attachment.Healed
+13949622649	1	ParticleEmitter	Grid8x8	NEW	VfxInstance.smoke2
+13975880803	1	ParticleEmitter	Grid4x4	yes	Animals.luckyblock.075.Basic Blurry
+13992197350	1	ParticleEmitter	Grid4x4	yes	Animals.LuckyTorso.Attachment.pulse
+14002915397	1	ParticleEmitter	None	NEW	VfxInstance.stepfx.windpush2
+14004145197	1	ParticleEmitter	Grid4x4	yes	Animals.Model.THead.Stylized Energy
+14005262616	1	ParticleEmitter	None	yes	Particle Pack.The Golden Particle Pack.Anime.ForceField-01.Main.ForceField3
+14006773822	1	ParticleEmitter	Grid4x4	yes	Particle Pack.The Golden Particle Pack.Anime.Smoke-01.Main.Smoke1
+14050038331	1	ParticleEmitter	None	yes	VfxInstance.aura1
+14052683457	1	ParticleEmitter	Grid2x2	yes	Pierce.Pierce.Attachment.Attachment.Right Spike
+14152113700	1	ParticleEmitter	Grid4x4	yes	StarFloorAura.Floor.Attachment.Slightly glowing
+14221329252	1	ParticleEmitter	None	yes	PinkBlueAura.Floor Att.Glowing Symbol Outline
+14471362207	1	ParticleEmitter	Grid8x8	yes	Sword.Sword.Blade.Energy Bezier Spec
+14487627561	1	ParticleEmitter	Grid2x2	NEW	VfxInstance.floorfx.speed2
+14543379496	1	Trail	-	yes	IceBullet.BeamStretched Wave
+14591895021	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Auras.RNG-Aura-01.HumanoidRootPart.Main.Floor2
+1463840694	1	ParticleEmitter	None	yes	VFX.Folder.BasicHit.AttachmentBig.ParticleEmitter
+1463903184	1	ParticleEmitter	None	yes	VFX.Folder.BasicHit.Guard.GuardBreak2
+14657035983	1	ParticleEmitter	None	yes	IceGun.IceGun.Tip.Attachment.Flare135New
+14727016281	1	ParticleEmitter	Grid8x8	yes	VfxInstance.aura1
+14738257845	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack (Water Based).Folder.Part.rainbow
+14850571039	1	ParticleEmitter	None	NEW	VfxInstance.stepfx.windpush1
+14919880888	1	ParticleEmitter	Grid4x4	yes	Sword.Sword.Blade.Grey Galaxy Smoke
+14945581435	1	ParticleEmitter	Grid4x4	yes	Particle Pack.Particle Pack (Water Based).Folder.Part.Water3
+14994923079	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.droplets
+15014002418	1	ParticleEmitter	Grid4x4	yes	Astral Copy.1.Thin blurred expanding
+15039594209	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.aura2
+15041986460	1	ParticleEmitter	Grid4x4	yes	Particle Pack.The Golden Particle Pack.Anime.Charge-01.Main.Energy2
+15041986621	1	ParticleEmitter	Grid4x4	yes	Particle Pack.The Golden Particle Pack.Anime.Charge-01.Main.Energy1
+15080938641	1	ParticleEmitter	None	NEW	VFX.VFX.RedSlash_VFX.A.S5
+15081467386	1	ParticleEmitter	Grid4x4	yes	Particle Pack.Particle Pack (Water Based).Folder.Part.Water Slash 2
+15264848485	1	ParticleEmitter	None	NEW	TargetCircle.TargetCircle.Impact.Impact346
+15333808121	1	ParticleEmitter	None	yes	Animals.Model.THead.Attachment.Impact117
+15435019950	1	ParticleEmitter	Grid4x4	NEW	Slashes.Attachment.Zigzag 2
+15442057794	1	ParticleEmitter	Grid4x4	NEW	Animals.Hat1.Hit
+15484660091	1	ParticleEmitter	Grid8x8	NEW	VfxInstance.aura3
+15501967496	1	ParticleEmitter	None	yes	Space.Space area.Attachment.Impact128
+15502029648	1	ParticleEmitter	None	yes	TargetCircle.TargetCircle.Impact.Impact156
+15514662196	1	ParticleEmitter	Grid4x4	yes	Particle Pack.The Golden Particle Pack.Anime.ForceField-Break-01.Main.Break3
+15588457510	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.floorfx.speed1
+15588515660	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.Tung.lightning2
+15828867903	1	ParticleEmitter	Grid4x4	yes	Animals.LuckyTorso.Stylized Smoke24
+15999331354	1	ParticleEmitter	Grid4x4	yes	Particle Pack.Particle Pack (Water Based).Folder.Part.Water Slash
+16015157826	1	ParticleEmitter	Grid4x4	yes	Constellation.3.Strange Overlay Shards
+16034321024	1	ParticleEmitter	None	yes	Astral Copy.2.Impact587
+16171528032	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack (Water Based).Folder.Part.dots
+16171607099	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack (Water Based).Folder.Part.shards
+16172858603	1	ParticleEmitter	Grid4x4	yes	Particle Pack.Particle Pack (Water Based).Folder.Part.mist
+16227239760	1	ParticleEmitter	None	NEW	Spear.Aura.Stars
+16227446933	1	ParticleEmitter	None	NEW	Spear.Aura.Balls
+16343203857	1	Beam	-	NEW	Spear.Aura.poleBeam
+16477162837	1	ParticleEmitter	Grid4x4	yes	Particle Pack.The Golden Particle Pack.Anime.Shoot-01.Main.Shockwave1
+16523910992	1	ParticleEmitter	None	NEW	Animals.luckyblock.103.dots
+16615669232	1	Beam	-	NEW	Spear.Aura.auraBeam
+16664772965	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.Water-02.Main.Water1
+16664856199	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.Blood-01.Main.Blood1
+16668936898	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.Blood-Punch-01.Main.Blood1
+16669046762	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.Blood-Punch-01.Main.Blood2
+16669188960	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.Smoke-01.Main.Smoke1
+16669505937	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Big.Tornado-01.Main.Windspin2
+16669782675	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Big.Tornado-01.Main.Windspin4
+16669803246	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Big.Tornado-01.Main.Windspin1
+16669903446	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Big.Tornado-01.Main.Windspin5
+16676250078	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.Lighting-03.Main.Lighting4
+16676262776	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.Lighting-03.Main.Lighting3
+16676544947	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.Fire-02.Main.Fire1
+16678293642	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Heads.Angry-01.Main.Angry
+16678313371	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Heads.Surprised-02.Main.Surprised
+16678333910	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Heads.Surprised-01.Main.Surprised
+16678362161	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Heads.Confused-01.Main.Confused
+16678929169	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.Punch-02.Main.Hit1
+16693839254	1	ParticleEmitter	Grid4x4	yes	Particle Pack.Particle Pack (Water Based).Folder.Part.Fishes 2
+16694595394	1	ParticleEmitter	Grid4x4	yes	Particle Pack.Particle Pack (Water Based).Folder.Part.bubbles
+16777577977	1	ParticleEmitter	Grid2x2	NEW	Animals.Meshes/DUDE_Cube.001 (2).WWind
+16865854535	1	ParticleEmitter	Grid4x4	NEW	RootPart.water3
+16865995882	1	ParticleEmitter	Grid4x4	NEW	RootPart.water2
+16866104311	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.floorfx.drops1
+16867352057	1	ParticleEmitter	Grid4x4	NEW	Animals.LuckyTorso.Fire
+16867371255	1	ParticleEmitter	Grid4x4	yes	Pastel Explosion.VFX.5
+16867483883	1	ParticleEmitter	Grid4x4	NEW	Animals.luckyblock.075.Stylized Smoke53 fading 2
+16867530947	1	ParticleEmitter	Grid4x4	NEW	WaterImpact.Impact.Smoke40
+16877839414	1	ParticleEmitter	Grid4x4	yes	Circle.LobbyCircle.Bottom.Circles
+16878077936	1	ParticleEmitter	None	yes	TargetCircle.TargetCircle.Circle.Circle18
+16878142704	1	ParticleEmitter	None	NEW	TargetCircle.TargetCircle.Circle.Circle53
+16879834064	1	ParticleEmitter	None	NEW	Old Fireball.Impact.Spec37
+16880024457	1	ParticleEmitter	Grid4x4	yes	Gravity.Gravity attack.Floor.1.Impact8
+16892242416	1	ParticleEmitter	None	yes	Pastel Explosion.VFX.9
+16892258895	1	ParticleEmitter	None	yes	Old Fireball.Impact.Impact25
+16892282672	1	ParticleEmitter	None	NEW	Astral Copy.Impact.Impact30
+16924410706	1	ParticleEmitter	Grid4x4	yes	VfxInstance.floorfx.fx.wind1
+16924727059	1	ParticleEmitter	Grid4x4	yes	Animals.LuckyTorso.Onesided Smoke Puff
+16937107174	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.Punch-01.Main.Hit1
+16937115673	1	ParticleEmitter	Grid2x2	NEW	Particle Pack.The Golden Particle Pack.Anime.Punch-03.Main.Hit1
+16937144632	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Anime.Crack-01.Main.Floor2
+16937229477	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Anime.Crack-01.Main.Floor1
+16939611858	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.Slash-01.Main.Slash1
+16939835586	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Anime.Blood-02.Main.Blood1
+16950679789	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Anime.Wind-01.Main.Wind1
+16951289316	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.Fire-Slash-01.Main.SlashFireSpecs1
+16951304645	1	ParticleEmitter	Grid4x4	NEW	Particle Pack.The Golden Particle Pack.Anime.Fire-Slash-01.Main.SlashFire1
+16951501423	1	ParticleEmitter	Grid2x2	NEW	Particle Pack.The Golden Particle Pack.Anime.Lighting-03.Main.Lighting2
+16951505034	1	ParticleEmitter	Grid2x2	NEW	Particle Pack.The Golden Particle Pack.Anime.Lighting-03.Main.Lighting1
+16953209220	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Anime.Portal-Enter-01.Main.PortalLines
+16953324078	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Anime.Portal-Enter-01.Main.PortalOutline
+16954586568	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Big.Lighting-01.Main.Impact1
+16954602535	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Big.Lighting-01.Main.Impact3
+16956497860	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Auras.RNG-Aura-01.HumanoidRootPart.Main.Floor3
+16956569427	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Auras.RNG-Aura-01.HumanoidRootPart.Main.Floor1
+16957275379	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Big.Tornado-01.Main.Impact1
+17005538321	1	ParticleEmitter	Grid4x4	NEW	Lightning Projectile.Impact.Lightning23
+17005836128	1	ParticleEmitter	Grid4x4	NEW	Lightning Projectile.Impact.Lightning24
+17006066812	1	ParticleEmitter	Grid4x4	NEW	Animals.Meshes/BLEH_luckyblock.100.Attachment.Charge
+17006070511	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.square3
+17062454366	1	ParticleEmitter	None	yes	Pastel Explosion.VFX.7
+17063107542	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Big.Ball-01.Main.Circle
+17067057050	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Big.Big-Crack-01.Main.Impact1
+17067103637	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Big.Big-Crack-01.Main.Impact2
+17069520541	1	ParticleEmitter	Grid4x4	NEW	Animals.Model.THead.Attachment.Slash2
+17070283452	1	ParticleEmitter	Grid4x4	NEW	Animals.LuckyTorso.Mob1
+17086022111	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Auras.RNG-Aura-02.HumanoidRootPart.Top.Collide
+17086063752	1	ParticleEmitter	None	yes	Particle Pack.The Golden Particle Pack.Anime.Shield-01.Main.ParticleEmitter
+17086390547	1	ParticleEmitter	Grid4x4	yes	Particle Pack.The Golden Particle Pack.Anime.Shield-Break-01.Main.Shockwave
+17086409913	1	ParticleEmitter	None	yes	Particle Pack.The Golden Particle Pack.Anime.Shield-Break-01.Main.Specs
+17087151546	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Auras.RNG-Aura-02.HumanoidRootPart.Top.Stars
+17087448166	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Auras.RNG-Aura-03.HumanoidRootPart.Bottom.idk
+17087507236	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Auras.RNG-Aura-03.HumanoidRootPart.Top.idk
+17087518099	1	Beam	-	NEW	Particle Pack.The Golden Particle Pack.Auras.RNG-Aura-03.HumanoidRootPart.Top.Beam
+17087712772	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Auras.RNG-Aura-03.HumanoidRootPart.Bottom.idk
+17087733793	1	ParticleEmitter	None	NEW	Particle Pack.The Golden Particle Pack.Auras.RNG-Aura-03.HumanoidRootPart.Top.idk
+17088300017	1	ParticleEmitter	None	yes	Particle Pack.The Golden Particle Pack.Anime.Shield-Break-01.Main.Specs
+17116649003	1	ParticleEmitter	Grid4x4	yes	Animals.LuckyTorso.Mob
+17163681103	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.camerashot.ParticleEmitter
+17177557810	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.stepfx.crescents2
+173990220	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Hexagon.ParticleEmitter
+17426530339	1	ParticleEmitter	None	yes	VfxInstance.hazard
+1742722513	1	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.Rain Effect.rain.ParticleEmitter
+17612128831	1	ParticleEmitter	Grid4x4	yes	StarFloorAura.Floor.Impact.Fast spiky wave
+178587598	1	ParticleEmitter	None	NEW	MLG.ParticleEmitter
+18227093452	1	ParticleEmitter	Grid4x4	yes	Animals.Model.THead.Energy
+18350947061	1	ParticleEmitter	Grid2x2	yes	Emerald Colouring.Impact.Round Spikey  Impact
+18446116513	1	ParticleEmitter	None	yes	Animals.Model.THead.Attachment.Sideways Spec 5
+18511876754	1	ParticleEmitter	None	yes	VfxInstance.9
+18543716576	1	ParticleEmitter	None	NEW	VfxInstance.dust2
+1858602290	1	Beam	-	yes	Circle.LobbyCircle.Bottom.Lines1
+18765326355	1	ParticleEmitter	None	yes	Astral Copy.2.Impact145
+18809379295	1	ParticleEmitter	None	NEW	Pastel Explosion.VFX.11
+18809407115	1	ParticleEmitter	None	NEW	Pastel Explosion.VFX.12
+1882230139	1	ParticleEmitter	None	NEW	VFX.Folder.Model.Model.Aura.Attachment.Aura1
+18833071284	1	ParticleEmitter	Grid4x4	NEW	VfxInstance.lightning1
+18836944836	1	ParticleEmitter	None	yes	IceBullet.Attachment.Flare174New
+189287583	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Leaf.Leaf
+189845859	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Fire.Fire
+199456287	1	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.Light.Ball1Light
+2058077944	1	ParticleEmitter	None	yes	VFX..Aura.Moon.woosh
+208253379	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Illumiauti.Illuminati
+213222519	1	ParticleEmitter	None	NEW	VFX.Folder.Meteor.Part.CenterAttachment0.Smoke
+217245118	1	ParticleEmitter	None	NEW	VFX.Folder.DarkOrbSkill.InnerParticleDome.Attachment.Shine
+2175393653	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Skulls.ParticleEmitter
+2175415493	1	ParticleEmitter	None	NEW	Particle Pack.Particles.DNA.ParticleEmitter
+222293789	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Flame.Flame
+2224335043	1	ParticleEmitter	None	NEW	Part.ParticleEmitter
+2286297003	1	ParticleEmitter	None	NEW	VFX.Folder.BasicHit.ToolHit.Particles
+229177260	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Smiley.ParticleEmitter
+241443475	1	ParticleEmitter	None	NEW	Fire.ParticleEmitter
+241585792	1	ParticleEmitter	None	NEW	Part.Bubbles
+241600108	1	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.yin yang.Torso.Attachment.ParticleEmitter
+241620040	1	ParticleEmitter	None	NEW	Mage Throwing BubbleWater.Handle.ParticleEmitter
+241687813	1	ParticleEmitter	None	NEW	Particle Pack.Particles.NachoCheeseDoritos.ParticleEmitter
+241717907	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Water.Water
+241868005	1	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.H - Rain Pour.Rain1
+242074928	1	ParticleEmitter	None	NEW	Particle Pack.Particles.CoolRanchDoritos.ParticleEmitter
+242121500	1	ParticleEmitter	None	NEW	Particle Pack.Particles.RainFall.Rain_Splash.ParticleEmitter
+242218744	1	ParticleEmitter	None	NEW	Particle Pack.Particles.BubblesV2.BubblesV2
+242841250	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Arrow.Arrow
+242842525	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Feather.ParticleEmitter
+242985672	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Circles.Circles
+243043414	1	ParticleEmitter	None	NEW	Fire.ParticleEmitter
+243134825	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Confusion.ParticleEmitter
+243134865	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Hearts.ParticleEmitter
+243579869	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Smoke.ParticleEmitter
+243728206	1	ParticleEmitter	None	yes	Particle Pack.Particles.Magic.ParticleEmitter
+243801053	1	ParticleEmitter	None	NEW	Part.ParticleEmitter
+244221613	1	ParticleEmitter	None	NEW	VFX.Folder.Meteor.Part.BeamAttachment1.Wave0
+2450392732	1	ParticleEmitter	None	NEW	VFX.Folder.R6.HumanoidRootPart.Attachment.pul
+246689799	1	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.Core.ParticleEmitter
+247377636	1	ParticleEmitter	None	NEW	Part.ParticleEmitter Tertiary
+249457624	1	ParticleEmitter	None	NEW	Particle Pack.Particles.OutlinedCircle.ParticleEmitter
+254711773	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Smoke.ParticleEmitter
+255513949	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Electricity.ParticleEmitter
+255514024	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Electricity.ParticleEmitter
+257173628	1	ParticleEmitter	None	NEW	VFX.Folder.Model.MeshPart.ParticleEmitter
+262362794	1	ParticleEmitter	None	NEW	Part.Frost
+2650753181	1	ParticleEmitter	None	NEW	VFX.Rainbow Star Periastron.Server.BlackHole.Particles.Vortex
+273085464	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Smoke.ParticleEmitter
+2733909040	1	ParticleEmitter	None	NEW	VFX.Folder.Stuff.Attachment.Burst2
+278520320	1	ParticleEmitter	None	yes	Part.P3
+281633012	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Earth.Earth
+283710844	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Part.Attachment.ParticleEmitter
+2860164836	1	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.fire deity.Torso.Attachment.ParticleEmitter
+287437766	1	ParticleEmitter	None	NEW	VFX..Torso.Ring.Flakes
+288905697	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Stars.ParticleEmitter
+290968480	1	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.water.Torso.Attachment.ParticleEmitter
+291643237	1	ParticleEmitter	None	NEW	Part.ParticleEmitter
+2956681067	1	ParticleEmitter	None	NEW	VFX.Aura.Torso.ParticleEmitter
+295982307	1	ParticleEmitter	None	NEW	Part.ParticleEmitter
+298947115	1	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.yin yang.Torso.Attachment.ParticleEmitter
+300899196	1	ParticleEmitter	None	NEW	Part.ParticleEmitter
+300899275	1	ParticleEmitter	None	NEW	Part.ParticleEmitter
+300899323	1	ParticleEmitter	None	NEW	Part.ParticleEmitter
+300899374	1	ParticleEmitter	None	NEW	Part.ParticleEmitter
+300899419	1	ParticleEmitter	None	NEW	Part.ParticleEmitter
+300899453	1	ParticleEmitter	None	NEW	Part.ParticleEmitter
+300899516	1	ParticleEmitter	None	NEW	Part.ParticleEmitter
+301851161	1	ParticleEmitter	None	yes	VFX.Folder.agagsadg.Attachment.Hit2
+304113188	1	ParticleEmitter	None	yes	Part.LavaFlow
+304437537	1	ParticleEmitter	None	NEW	Flames.Flame
+3048527478	1	ParticleEmitter	None	NEW	VFX.Folder.Particles.Particle1.Attachment.ParticleEmitter
+3057073083	1	ParticleEmitter	None	yes	Spawn.Attachment.Slightly Rounded Star
+3071902048	1	ParticleEmitter	None	NEW	VFX.Folder.hit.Part.Attachment.Hit2
+3071903961	1	ParticleEmitter	None	NEW	VFX.Folder.hit.Part.Attachment.Hit2
+3176084492	1	ParticleEmitter	None	NEW	VFX.Folder.Model.Dummy.HumanoidRootPart.FireExp.F1
+321105074	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Eruption.Smoke
+321556991	1	ParticleEmitter	None	yes	Part.ParticleEmitter
+33234785	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Roblox.Roblox
+341300088	1	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.shadow.Torso.Attachment.ParticleEmitter
+345614040	1	ParticleEmitter	None	NEW	Pixelate_Particle.Pixelate
+348103573	1	ParticleEmitter	None	NEW	VFX.Folder.Meteor Spawn.Part.CenterAttachment.Smoke
+348501325	1	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.demonic.Torso.Attachment.pulse
+3499610614	1	ParticleEmitter	None	yes	VFX.Folder.agagsadg.Hit2
+3511307225	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Core.ParticleEmitter
+35755888	1	ParticleEmitter	None	NEW	Part.ParticleEmitter
+376023896	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Wind.Wind
+377726479	1	ParticleEmitter	None	NEW	Particle Pack.Particles.Puff.Puff
+380602004	1	ParticleEmitter	None	NEW	VFX..Head.head.petal
+3916186365	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.nature.Torso.Attachment.ParticleEmitter
+405886187	1	ParticleEmitter	None	NEW	Part.ParticleEmitter
+4150730830	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Part.a1.Hit2
+419625073	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.A - Droplets.Droplets
+436714124	1	ParticleEmitter	None	NEW	VFX..Aura.Moon.Moon
+4390493166	1	Beam	-	NEW	VFX..Torso.Five
+457357537	1	ParticleEmitter	None	NEW	Part.Question
+4609089148	1	ParticleEmitter	None	NEW	VFX.Folder.Hit Effect [Kit].Hit Effect 1.Attachment.Main Spark
+4609120431	1	ParticleEmitter	None	NEW	VFX.Folder.Hit Effect [Kit].Hit Effect 1.Attachment.Shockwave
+4718897173	1	Trail	-	NEW	VFX.Folder.Part.Attachment.Trail
+4726930169	1	ParticleEmitter	None	NEW	VFX.Folder.DarkOrbSkill.InnerParticleDome.Attachment.Center
+476778304	1	ParticleEmitter	None	yes	VFX.Folder.Model.Model.Aura.Attachment.ParticleEmitter
+4791826133	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Core.Shine
+480483982	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Lightning.Lightning
+483124183	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Part.a1.Wave
+4936211373	1	ParticleEmitter	None	yes	StarFloorAura.Floor.Attachment.3.thick ring
+494046218	1	ParticleEmitter	None	NEW	VFX.Folder.Slash Genshin Pack.Torso.ParticleA.HeavySlash
+4975465603	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5001001365	1	ParticleEmitter	None	NEW	VFX.Folder.Model.Impact.Sparkle
+501546562	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Core.ParticleEmitter
+502107146	1	ParticleEmitter	None	NEW	VFX.Folder.Meteor.Part.Sparkle
+5059416965	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5059527230	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5059545109	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5059556437	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5059575678	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5102994750	1	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.HitEff3.splode.ParticleEmitter
+5155117633	1	ParticleEmitter	None	NEW	VFX.Folder.Part.Attachment.ParticleEmitter
+5155825850	1	Trail	-	yes	FireBullet.BeamDrag Thick
+5179105576	1	Beam	-	NEW	VFX.Folder.Part.Attachment.Beam
+519555882	1	ParticleEmitter	None	NEW	Part.Dragon
+5238478413	1	ParticleEmitter	None	NEW	VFX.Folder.Block.HumanoidRootPart.Attachment.Parti2
+5238574777	1	ParticleEmitter	None	NEW	VFX.Folder.Block.HumanoidRootPart.Attachment.Parti5
+5239271518	1	ParticleEmitter	None	NEW	VFX.Folder.Block.HumanoidRootPart.Attachment.Parti6
+5259318941	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5259350470	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5259392291	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5259455940	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5259486177	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5259508588	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5259529792	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5259589000	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5259803254	1	ParticleEmitter	None	NEW	VFX.Folder.Hit Effect [Kit].Hit Effect 1.Attachment.Ring
+530839385	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.A PART WOAH.aura de fundo
+5309396094	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5309396574	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5309397437	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5309397920	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5310883966	1	Beam	-	NEW	VFX.VFX.Radical_Beam.Main4
+5311019692	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5311020240	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5311021013	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5311021681	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5319757616	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5319760646	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5319761683	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5319763670	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5319767042	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5319767945	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5320395241	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5320395820	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5320396458	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5320396964	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5320399816	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5320400553	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5320401463	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5320407484	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5320409098	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5320411483	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5320412027	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5320412694	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5320460025	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5320461870	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5325351689	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+534953301	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Waterfall.Plunge.Mist
+5403480383	1	ParticleEmitter	None	NEW	VFX.Folder.Parry burst.Attachment.line
+5420292447	1	ParticleEmitter	None	NEW	VFX.Folder.Block.HumanoidRootPart.Attachment.Parti4
+551638771	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Part.a1.ParticleEmitter
+5638167113	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5638167770	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5638168605	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5638168890	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5638169137	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5638169715	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5638170046	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5638199267	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+56627619	1	ParticleEmitter	None	NEW	RobuxCloud.ParticleEmitter
+5688488020	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.HitEff3.splode.ParticleEmitter
+5812378274	1	ParticleEmitter	None	NEW	VFX.Folder.Part.Attachment.ParticleEmitter
+5830549480	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5881440642	1	ParticleEmitter	None	NEW	VFX.Folder.Hit.Attachment.spark
+5889807991	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5889822044	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5889857268	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+5889875399	1	Beam	-	yes	Model.Beam Holder.Attachment.Beam
+6002738749	1	ParticleEmitter	None	NEW	VFX.Folder.HEAVY Punch Genshin pack.Torso.ParticleA.Blood
+6045867277	1	Beam	-	yes	VFX..Torso.BottomMain.Beam
+6150099806	1	ParticleEmitter	None	NEW	VFX.Folder.BasicHit.ToolHit.Circle
+6154696618	1	ParticleEmitter	None	NEW	VFX.Folder. .Healed.Attachment.Shine
+6201773939	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Part.ParticleEmitter
+620876734	1	ParticleEmitter	None	NEW	Particle Pack.Particles.RobuxCloud.Robux
+6219939930	1	ParticleEmitter	None	NEW	VFX.Folder.BasicHit.ToolHit.Glare
+6324521395	1	ParticleEmitter	None	NEW	Particle Pack.PARTICLE PACK by ReiAkaris.BASE.04 - BLOOD.A - SUDDEN WOUND.MIDDLE.BLOOD02
+6337277439	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Particle Block holder.Middle.ParticleEmitter
+6337279363	1	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.Particle Block holder.Middle.ParticleEmitter
+6337281108	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Particle Block holder.Middle.ParticleEmitter
+6428800497	1	Beam	-	NEW	VFX.Folder.Model.Model.Model.Part.Beam
+6428867170	1	Beam	-	NEW	VFX.Folder.Model.Model.Model.Part.Beam
+6458858843	1	ParticleEmitter	None	NEW	VFX.Aura.Torso.ParticleEmitter
+6475162564	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Particle Block holder.ParticleEmitter
+6487659613	1	ParticleEmitter	None	NEW	VFX.Folder.BasicHit.Attachment.ParticleEmitter2
+6569253302	1	ParticleEmitter	None	yes	VFX.Folder.Particles.Particle3.ParticleEmitter
+6569253722	1	ParticleEmitter	None	yes	VFX.Folder.Particles.Particle3.ParticleEmitter
+6569254155	1	ParticleEmitter	None	yes	VFX.Folder.Particles.Particle3.ParticleEmitter
+6590251003	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Particle Block holder.Middle.ParticleEmitter
+6594529149	1	ParticleEmitter	None	NEW	VFX.Folder.Parry burst.Attachment.2
+6602413638	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Particle Block holder.Middle.ParticleEmitter
+6602421253	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.Particle Block holder.Middle.ParticleEmitter
+6659468252	1	ParticleEmitter	None	NEW	VFX.Folder.Model.JanKenPO.Attachment.KEN
+6700009498	1	ParticleEmitter	None	yes	Particle Pack.PARTICLE PACK by ReiAkaris.PACKS.07 - PORTAL [A].MIDDLE.CORE
+6756260136	1	ParticleEmitter	None	NEW	VFX.Folder.Model.VFXHolder.One.B
+6794268634	1	ParticleEmitter	None	NEW	VFX.Folder.HealAoe.B
+6820233329	1	ParticleEmitter	None	NEW	VFX.Folder.HealAoe.A.A
+6820680001	1	ParticleEmitter	None	yes	Particle Pack.Particle Pack.HitEff2.Attachment.ParticleEmitter
+6820785776	1	ParticleEmitter	None	NEW	VFX.Folder.Pull.Rage Pull.Attachment.Debris
+6820806418	1	ParticleEmitter	None	NEW	VFX.Folder.Pull.Rage Pull.Attachment.Hit
+6820821916	1	ParticleEmitter	None	yes	VFX.Folder.Pull.Rage Pull.Attachment.HitLines
+682921330	1	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.nature.Torso.Attachment.ParticleEmitter
+6842608743	1	ParticleEmitter	None	NEW	VFX.Folder.SSJ3.Lightning.Form_Aura
+6842615123	1	ParticleEmitter	None	NEW	VFX.Folder.SSJ3.Lightning.Form_Aura
+6842631505	1	ParticleEmitter	None	NEW	VFX.Folder.SSJ3.Lightning.Form_Aura
+6842632995	1	ParticleEmitter	None	NEW	VFX.Folder.SSJ3.Lightning.Form_Aura
+6865207742	1	ParticleEmitter	None	NEW	Particle Pack.Particle Pack.HitEff.Attachment.Folder.ParticleEmitter
+6909741538	1	ParticleEmitter	None	yes	Animals.THead.Attachment.Star156
+6921525952	1	ParticleEmitter	None	NEW	VFX.Folder.Hit.Attachment.shockwave
+6921540370	1	ParticleEmitter	None	NEW	VFX.Folder.Hit.Attachment.circle
+6921558158	1	ParticleEmitter	None	NEW	VFX.Folder.Hit.Attachment.Sparks
+6921954102	1	ParticleEmitter	None	NEW	VFX.Folder.Hit.Attachment.Hit
+6921954728	1	ParticleEmitter	None	NEW	VFX.Folder.Hit.Attachment.Hit

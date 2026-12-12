@@ -1,0 +1,244 @@
+{
+  "main": {
+    "id": "ad3858bc96d2c03b",
+    "type": "split",
+    "children": [
+      {
+        "id": "331c2df944f4db19",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ab48c1fa97d948d5",
+            "type": "leaf",
+            "state": {
+              "type": "rho-network",
+              "state": {},
+              "icon": "globe",
+              "title": "Rho Network"
+            }
+          },
+          {
+            "id": "80056b82bf1236d4",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "96dc24a6c62bb3b4",
+    "type": "split",
+    "children": [
+      {
+        "id": "64931a4a990b8acd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b39ef051c5478f60",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "6520f0271ae3573d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7f6286bd78fdc0d2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "4e0f87e2eacd8328",
+    "type": "split",
+    "children": [
+      {
+        "id": "e20a85c9bbde152c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "60a00cb389b395b0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "6422a1a69e1444e3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "412f3d0ab5efe129",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9d330befa06c1b4d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b7ffb770afbc64c5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "rho-network:Open Rho Network": false
+    }
+  },
+  "active": "80056b82bf1236d4",
+  "lastOpenFiles": [
+    "README.md",
+    "09_Claude_Skills/Modeling & Characters/blender-creature.md",
+    "09_Claude_Skills/Modeling & Characters/blender-hair-grooming.md",
+    "09_Claude_Skills/Modeling & Characters/roblox-character-modeling.md",
+    "10_VFX/Effect Studies/Silent Edge sword cutscene.md",
+    "09_Claude_Skills/Animation/janim.md",
+    "02_Animation/Blender Animation Workflow.md",
+    "02_Animation/Animation MOC.md",
+    "09_Claude_Skills/Animation/roblox-vfx-animation.md",
+    "10_VFX/VFX - What Goes Where.md",
+    "10_VFX/VFX Textures/Texture Library/Texture Library.md",
+    "10_VFX/VFX Textures/Texture Library/Gradients/Plugin Textures/thumbs/9379271565_thumb420.png",
+    "10_VFX/VFX Textures/Texture Library/Gradients/Plugin Textures/thumbs/901813002_thumb420.png",
+    "10_VFX/VFX Textures/Texture Library/Gradients/Plugin Textures/thumbs/901813002_thumb420_alt3.png",
+    "10_VFX/VFX Textures/Texture Library/Gradients/Plugin Textures/thumbs/8952316417_thumb420_alt3.png",
+    "10_VFX/VFX Textures/Texture Library/Gradients/Plugin Textures/thumbs/8952286648_thumb420.png",
+    "10_VFX/VFX Textures/Texture Library/Gradients/Plugin Textures/thumbs/8952316417_thumb420.png",
+    "10_VFX/VFX Textures/Texture Library/Gradients/Plugin Textures/thumbs/8952284246_thumb420.png",
+    "10_VFX/VFX Textures/Texture Library/Gradients/Plugin Textures/thumbs/8952262185_thumb420.png",
+    "10_VFX/VFX Textures/Texture Library/Gradients/Plugin Textures/thumbs/8952262185_thumb420_alt3.png",
+    "10_VFX/VFX Textures/Texture Library/Gradients/Plugin Textures/thumbs/8952258450_thumb420_alt3.png",
+    "10_VFX/VFX Textures/Texture Library/Gradients/Plugin Textures/previews",
+    "10_VFX/VFX Textures/Texture Library/Gradients/Plugin Textures/thumbs",
+    "10_VFX/VFX Textures/Texture Library/Gradients/Plugin Textures/originals",
+    "10_VFX/VFX Textures/Texture Library/Gradients/Plugin Textures/Gradients - Plugin Textures.md",
+    "10_VFX/VFX Textures/Texture Library/Gradients/Plugin Textures",
+    "10_VFX/VFX Textures/Texture Library/Gradients",
+    "10_VFX/VFX Textures/Texture Library/Plugin Texture Index.md",
+    "10_VFX/VFX Textures/Texture-to-VFX Index.md",
+    "10_VFX/VFX Textures/Texture Library/Water and Liquids/Plugin Textures/Water and Liquids - Plugin Textures.md",
+    "10_VFX/VFX Textures/Texture Library/Water and Liquids/Plugin Textures/thumbs",
+    "10_VFX/VFX Textures/Texture Library/Water and Liquids/Plugin Textures/previews",
+    "10_VFX/VFX Textures/Texture Library/Water and Liquids/Plugin Textures/originals",
+    "10_VFX/VFX Textures/Texture Library/Water and Liquids/Plugin Textures",
+    "10_VFX/VFX Textures/Texture Library/Water and Liquids",
+    "10_VFX/VFX Textures/Texture Library/Trails and Streaks/Plugin Textures/Trails and Streaks - Plugin Textures 3.md",
+    "10_VFX/VFX Textures/Texture Library/Trails and Streaks/Plugin Textures/Trails and Streaks - Plugin Textures 2.md",
+    "10_VFX/VFX Textures/Texture Library/Trails and Streaks/Plugin Textures/Trails and Streaks - Plugin Textures 1.md",
+    "10_VFX/VFX Textures/Texture Library/Trails and Streaks/Tex06_ArcSlashFlat.md",
+    "10_VFX/VFX Textures/Texture Library/Trails and Streaks/Tex05_ArcSlashGlow.md",
+    "10_VFX/VFX Textures/Texture Library/Text and Symbols/Plugin Textures/Text and Symbols - Plugin Textures 2.md",
+    "10_VFX/VFX Textures/Texture Library/Text and Symbols/Plugin Textures/Text and Symbols - Plugin Textures 1.md",
+    "10_VFX/VFX Textures/Texture Library/Text and Symbols/Plugin Textures/Text and Symbols - Plugin Textures 3.md",
+    "10_VFX/VFX Textures/Texture Library/Smoke and Clouds/Plugin Textures/Smoke and Clouds - Plugin Textures 2.md",
+    "10_VFX/VFX Textures/Texture Library/Smoke and Clouds/Plugin Textures/Smoke and Clouds - Plugin Textures 1.md",
+    "10_VFX/VFX Textures/Texture Library/Smoke and Clouds/Tex11_SolidSmokeBlob.md"
+  ]
+}
