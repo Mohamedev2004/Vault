@@ -15,6 +15,7 @@ Every skill Claude has on this PC, sorted by area. One note per skill: what it d
 ## 🧱 Modeling & Characters
 *props, creatures, sculpt, retopo, rigging, clothes, hair, faces*
 - [[roblox-character-modeling]]: Use for ANY Roblox character modelling request - anime-style R6 characters from a photo ("make this R6"), outfits and clothing over the R6 body, hair, faces, hats, hand-painted or sheet-projected textures, Blender to Roblox Studio export.
+- [[lihfolk-stud-voxel]]: Stud/LEGO-style voxel models for Roblox in headless Blender. Box-rig critters and pets with Luau clips; brick-pipeline bosses, mobs, vehicles, buildings and props as rigged GLBs. Copy the closest of 25 examples.
 - [[blender-creature]]: Turn reference images of a character, creature, pet or prop into a clean, Roblox-ready 3D model in Blender.
 - [[roblox-weapon-modeling]]: Model a stylized fantasy weapon (axe, sword, spear, staff, hammer) in Blender for Roblox, from a concept image to a textured low-poly mesh, using the high-to-low pipeline.
 - [[roblox-r6-rig-blender]]: The real Roblox R6 rig in Blender, for modeling (clothes, armour, accessories, weapons-in-hand sized to R6) and for posing and animating R6 characters.

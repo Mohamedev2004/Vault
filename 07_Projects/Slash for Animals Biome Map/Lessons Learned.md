@@ -50,6 +50,7 @@ Related: [[Biome Map Art Recipe]] · [[Zone Tracker]] · [[World Building MOC]]
 | "sunset similar vibe golden hour that gradually goes dark towards shadow realm" | The sky journey (recipe section 6): golden at the lobby -> night at Shadow Realm. User: "perfect" |
 | "more clouds and sun is pixelated" | Clouds Cover 0.67 (0.78 = grey overcast), own 1024 px sun texture |
 | Stays original | Original voxel designs only, no Toolbox/downloads, no copying a real game's assets |
+| "they look none like the one we made" (plot tiers v1, 2026-12-14) | A plot = **fence ring + upgrade sign only**, no floor, no buildings or props inside. Tiers change the fence style (wood -> glowing). See [[Plot Style References]] |
 
 **How the user gives feedback:** short messages + screenshots, often small iterative nudges ("slightly", "a bit more"). Make the change, screenshot it from the player's view, save, and confirm in plain words. Ask only when a request conflicts with an earlier one (e.g. walls closer vs upgrade room) - offer 2-3 options with a recommendation.
 
@@ -101,3 +102,51 @@ Related: [[Biome Map Art Recipe]] · [[Zone Tracker]] · [[World Building MOC]]
 - ~~Witchy pack~~ placed 2026-12-08 (recipe 5f).
 - ~~Zones 9-20~~ all built (map complete, 2026-12-08). Not yet checked under the night lighting in a playtest (pale Celestial walls may glare).
 - Check a thin bright line seen on the canyon floor at a low sun.
+
+## 5. Plot tiers + upgrade (2026-12-15)
+Full notes and file paths are in [[Plot Upgrade Tiers]] ("Files" and "Lessons learned"). The short version:
+- Place file: `/Users/bayamohamed/Documents/PlotTiers/studio/PlotTiers.rbxlx`. The Biome Map is read-only for that work.
+- `user_mouse_input` hits SurfaceGuis ~58 px above where they draw. Don't force a Scriptable camera from execute_luau.
+- SurfaceGui buttons: clone into PlayerGui with an Adornee; scale an inner Visual frame (not the button) with a centred AnchorPoint.
+- Audio: AudioPlayer → Wire → AudioEmitter + `DefaultListenerLocation = Enum.ListenerLocation.Camera`.
+- Re-inject edited `.luau` files into the rbxlx before the final save; `save_place` is Busy during a playtest.
+
+
+## 6. Meditation areas (2026-12-15)
+Full notes are in [[Meditation Areas]]. Key lessons:
+- Once a place is published, localhost HTTP is blocked. Paste sources inline as long strings instead.
+- Open Cloud Model and Animation uploads work once the user has approved the source folder.
+- R15 rest joints are world-aligned. Author poses as aim targets, then bake densely with Linear easing.
+- BillboardGuis don't render inside a ScreenGui or Folder. Parent them to the HRP. `screen_capture` skips AlwaysOnTop billboards.
+- Client per-frame idle motion overrides server tweens. Skip models flagged `Leaving`.
+- v2 feedback (user): every tier must have its own personality and components, not a recolour. Meditation needs its own upgrade animation and sounds, not the plot ones. The pose should be a stoic samurai seiza. The HUD must match the reference pixel for pixel, so sample colours from frames and measure sizes in reference points.
+- Vault `voxel_kit` colours are 0-255: a 0-1 tuple turns almost black, and Roblox multiplies vertex colour into neon parts.
+- Each Open Cloud upload is capped at 20 MB, so split large GLB packs.
+- v3 feedback: a seated player must read clearly, so keep a generous clearance box and check it in Blender. Upgrade buttons are floor pads with the native ProximityPrompt, as in the reference. Upgrades pop up from the ground like the plots. No yellow flash on x2. Calm ambient audio while meditating. Pack many scripts into an rbxmx Model upload to install them.
+- **Roblox GLB import turns meshes 180° about Y.** If a design depends on which way a piece faces, compare the Studio front with the Blender render before shipping. Symmetric pieces hide the flip. Fix it with a per-piece `CFrame.Angles(0, math.pi, 0)` after positioning.
+- v5 auras (place version 22): a client LocalScript draws an aura for any character with an `AuraTier` attribute. It is local only, under `workspace.CurrentCamera`. Details are in [[Meditation Areas]].
+- SurfaceGui ImageLabels have no additive blending.
+  - Black-background textures (alpha RGB or L) show as dark squares on plates.
+  - Use LA or RGBA textures on plates. Use black-background textures only on LightEmission 1 particles.
+- Aura colours must contrast with the shrine itself. Same colour on same colour washes out. Fix it with a deeper per-theme colour and a dark underlay under the sigil.
+- No solid black shapes behind the player. The user read the black eclipse disc as "something off". A glowing core (bright soft glow over a turning vortex or sun) works.
+- HRP.LookVector is -Z. To place things behind the body, rotate the frame by π about Y and use negative z. Keep them inside the shrine clearance box so shrine walls don't hide them.
+- Particle ZOffset < 0 keeps particles drawing behind the body, which protects the visibility rule.
+- `_G` in game scripts can't be read from execute_luau (separate VM). Test with visuals and attributes. A Server execute `_G` helper persists between Server calls in the same Play session.
+
+
+
+## Meadow Farm animals (2026-12-15)
+- Studded box-rig colours must be light (pack-level values); the renderer darkens mid-tones.
+- Studio rewrites a local .rbxlx on close: only edit the file while the place is closed.
+- Details: [[Meadow Farm Animals Build]]
+
+## Dark Forest animals (2026-12-15)
+- Rear-up / handstand clips: offset root_loc so the planted feet stay on the ground (rotations are world-space around bone heads).
+- Roblox shows ~31 Highlights at once; past that, enable outlines by distance.
+- Details: [[Dark Forest Animals Build]]
+
+## Voxel pets v2 (2026-12-15)
+- v1 box-rig animals were "voxel" but too coarse next to the reference pets. Study the user's clips frame by frame **before** modelling, not only when writing the roster.
+- Fine voxels (0.25 stud) plus greedy merge plus tone noise give the clip-2 look at about 600 Parts per pet. Roblox `Studs` surfaces are fixed at 1 stud, so finer studs need an uploaded tile image.
+- Details: [[Animal Clips Style Study]]

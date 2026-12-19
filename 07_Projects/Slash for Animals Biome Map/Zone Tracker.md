@@ -28,3 +28,7 @@ Slash for Animals biome map: 20 zones (all 20 built), 250 studs each, built with
 Water/lava from the user's descriptions goes on the sides and terraces, never on the canyon floor.
 
 Zones 17-20 (built 2026-12-08, place v95) sit in the night part of the sky journey (see recipe section 6): design them as night biomes with their own glows. Particle budget is full: trade effects, don't add.
+
+- Animal roster (2026-12-15, v2): 200 brand-new animals, 10 per zone, in natural colours (colours and sizes come later as mutations), to build in a brand-new place. See [[Animal Roster Proposal]].
+
+- Zone eggs (2026-12-17): one voxel egg per zone, built with the brick pipeline for the Animals place. See [[Zone Eggs]].
