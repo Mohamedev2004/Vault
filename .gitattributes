@@ -1,0 +1,14 @@
+# Reference art lives in LFS. Binaries never delta-compress, so a re-exported
+# sheet otherwise stores a full new copy in history forever.
+# Covers any folder named refs, at any depth, from this commit on. Images
+# committed before this file stay as plain blobs until they are next changed.
+**/refs/**/*.png  filter=lfs diff=lfs merge=lfs -text
+**/refs/**/*.jpg  filter=lfs diff=lfs merge=lfs -text
+**/refs/**/*.jpeg filter=lfs diff=lfs merge=lfs -text
+**/refs/**/*.gif  filter=lfs diff=lfs merge=lfs -text
+**/refs/**/*.webp filter=lfs diff=lfs merge=lfs -text
+**/refs/**/*.psd  filter=lfs diff=lfs merge=lfs -text
+**/refs/**/*.tga  filter=lfs diff=lfs merge=lfs -text
+**/refs/**/*.mp4  filter=lfs diff=lfs merge=lfs -text
+**/refs/**/*.mov  filter=lfs diff=lfs merge=lfs -text
+**/refs/**/*.npz  filter=lfs diff=lfs merge=lfs -text
